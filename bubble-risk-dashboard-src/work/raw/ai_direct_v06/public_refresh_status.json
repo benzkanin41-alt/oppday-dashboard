@@ -1,15 +1,15 @@
 {
-  "attempted_at": "2026-11-28T06:39:23.770790",
+  "attempted_at": "2026-11-29T05:59:58.576164",
   "sources": [
     {
       "name": "h100",
       "mode": "live",
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "name": "b200",
       "mode": "live",
-      "latest": "2026-11-27"
+      "latest": "2026-11-28"
     },
     {
       "name": "micron_q4_2026",
