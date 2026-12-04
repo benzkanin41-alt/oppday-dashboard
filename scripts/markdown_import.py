@@ -79,13 +79,27 @@ def summary_root(quarter: str) -> Path:
     return Path(profile["oppdayRoot"]) / quarter / "Oppday" / server.SUMMARY_DIR_NAME
 
 
+# Exact human-authorized source files for the 4 December continuation.  This
+# only permits their identifying headings; discover() still requires explicit
+# hash-bound aliases, matching primary/summary copies and the full inventory.
+SOURCE_LIMITED_HEADINGS = {
+    ('LHK', '3Q69', 'LHK Earning call 3Q69 (Source-limited).md'):
+        'aa511b633ac8045bbf5e37691f542134e18c4f8578ce1ed93aa6947de5a30ec5',
+    ('VL', '3Q69', 'VL Earning call 3Q69 (Source-limited).md'):
+        '331edd276d8e9c2668bd930567f0b408191c7aed01dd2e325db96f6f24077eee',
+}
+
+
 def read_markdown(path: Path, ticker: str, quarter: str) -> tuple[str, str]:
     before = path.stat()
     data = path.read_bytes()
     text = data.decode("utf-8-sig").replace("\r\n", "\n").replace("\r", "\n")
     require(bool(text.strip()) and "\x00" not in text and "\ufffd" not in text,
             "Markdown is empty or has invalid text")
-    descriptive_suffix = (r"(?:\s+—\s+YouTube autocaption)?"
+    digest = hashlib.sha256(data).hexdigest()
+    special = SOURCE_LIMITED_HEADINGS.get((ticker, quarter, path.name)) == digest
+    descriptive_suffix = (r"\s+\(Source-limited\)" if special else
+                          r"(?:\s+—\s+YouTube autocaption)?"
                           if path.name == f"{ticker}-Earning call-{quarter}-YouTube-autocaption.md" else "")
     require(bool(re.match(rf"^#\s+{re.escape(ticker)}\s+Earning call\s+{quarter}{descriptive_suffix}\s*$",
                           text.splitlines()[0], re.IGNORECASE)),
@@ -93,7 +107,7 @@ def read_markdown(path: Path, ticker: str, quarter: str) -> tuple[str, str]:
     after = path.stat()
     require((before.st_size, before.st_mtime_ns) == (after.st_size, after.st_mtime_ns),
             "Markdown changed while being read")
-    return hashlib.sha256(data).hexdigest(), text
+    return digest, text
 
 
 def accepted_source_aliases(job: dict) -> list[dict]:
