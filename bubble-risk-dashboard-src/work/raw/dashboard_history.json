@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-06 13:08:29 Bangkok",
+  "snapshot_generated_at": "2026-12-07 13:38:16 Bangkok",
   "prices": {
     "IBB": {
       "label": "Nasdaq theme: Biotechnology",
@@ -287258,8 +287258,8 @@
       "history_fetch_mode": "live",
       "history_fetch_status": {
         "mode": "live",
-        "fetched_at": "2026-12-06T06:08:14.158978+00:00",
-        "attempted_at": "2026-12-06T06:08:14.158978+00:00"
+        "fetched_at": "2026-12-07T06:37:54.212819+00:00",
+        "attempted_at": "2026-12-07T06:37:54.212819+00:00"
       },
       "market_session_date": "2026-12-04",
       "points": [
@@ -461188,6 +461188,10 @@
         {
           "date": "2026-12-04",
           "value": 59944.730469
+        },
+        {
+          "date": "2026-12-07",
+          "value": 59575.359375
         }
       ]
     },
@@ -489714,6 +489718,10 @@
         {
           "date": "2026-12-04",
           "value": 3618.688965
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3595.432617
         }
       ]
     },
@@ -526180,6 +526188,10 @@
         {
           "date": "2026-12-04",
           "value": 22272.519531
+        },
+        {
+          "date": "2026-12-07",
+          "value": 22432.230469
         }
       ]
     },
@@ -545046,6 +545058,10 @@
         {
           "date": "2026-12-04",
           "value": 25698.900391
+        },
+        {
+          "date": "2026-12-07",
+          "value": 25732.349609
         }
       ]
     },
@@ -574576,6 +574592,10 @@
         {
           "date": "2026-12-04",
           "value": 5241.549805
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5225.870117
         }
       ]
     },
@@ -782687,6 +782707,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-06",
+          "value": 3.19,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "NeoCloud B200": [
@@ -783271,6 +783298,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/b200",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-06",
+          "value": 7.65,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/b200",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "Hyperscaler H100": [
@@ -783844,6 +783878,13 @@
         },
         {
           "date": "2026-12-05",
+          "value": 7.04,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-06",
           "value": 7.04,
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
