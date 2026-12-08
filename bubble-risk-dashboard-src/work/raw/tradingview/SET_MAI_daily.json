@@ -1,7 +1,7 @@
 {
   "source": "TradingView chart websocket",
   "symbol": "SET:MAI",
-  "fetched_at": "2026-12-07T06:37:54.212819+00:00",
+  "fetched_at": "2026-12-08T10:06:21.843030+00:00",
   "schema_version": 2,
   "completed_through": "2026-12-04",
   "points": [
