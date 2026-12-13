@@ -54,6 +54,12 @@
     "used_for": "Yahoo Finance adapter context; current fetch status is reported separately."
   },
   {
+    "name": "Nasdaq validated cache fallback status",
+    "url": "https://api.nasdaq.com/api/quote/{symbol}/historical",
+    "publication_date": "Refresh attempted 2026-12-13; cached observations: SPY through 2026-12-11, QQQ through 2026-12-11, IWM through 2026-12-11, FEZ through 2026-11-09, VGK through 2026-12-11, EWJ through 2026-12-11, MCHI through 2026-12-11, FXI through 2026-12-11, INDA through 2026-12-11, EWY through 2026-12-11, ACWI through 2026-11-09, XLK through 2026-12-11, XLC through 2026-12-11, XLY through 2026-12-11, XLP through 2026-12-11, XLV through 2026-12-11, XLF through 2026-12-11, XLI through 2026-12-11, XLE through 2026-12-11, XLB through 2026-12-11, XLU through 2026-12-11, XLRE through 2026-11-09, SMH through 2026-12-11, IGV through 2026-12-11, SKYY through 2026-11-09, CIBR through 2026-11-09, IBB through 2026-12-11, ARKK through 2026-12-11",
+    "used_for": "Preserves complete market/sector/theme coverage when live retrieval fails. These observations are cached, not newly published or real-time quotes."
+  },
+  {
     "name": "FRED U.S. Treasury 2Y/5Y/10Y/30Y constant maturity yields",
     "url": "https://fred.stlouisfed.org/categories/115",
     "publication_date": "Historical series; latest observation date is shown in the curve",
@@ -128,10 +134,10 @@
   {
     "name": "Cboe VIX historical price data",
     "url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-    "publication_date": "updated daily; latest observation 2026-12-11; refresh mode: live; last successful retrieval: 2026-12-12T14:01:22.908700+00:00",
+    "publication_date": "updated daily; latest observation 2026-12-11; refresh mode: live; last successful retrieval: 2026-12-13T12:04:48.626133+00:00",
     "used_for": "VIX complacency row and 5-year sparkline in Froth Components.",
     "refresh_mode": "live",
-    "last_successful_fetch": "2026-12-12T14:01:22.908700+00:00"
+    "last_successful_fetch": "2026-12-13T12:04:48.626133+00:00"
   },
   {
     "name": "U.S. Treasury Daily Treasury Rates XML",
@@ -139,32 +145,32 @@
     "publication_date": "feed updated 2026-12-11T20:45:44Z; latest observation 2026-12-11",
     "used_for": "U.S. 2Y, 5Y, 10Y, and 30Y yield curve current-year observations and latest dashboard point.",
     "refresh_mode": "live",
-    "last_successful_fetch": "2026-12-12T14:01:43.584466+00:00"
+    "last_successful_fetch": "2026-12-13T12:05:10.448062+00:00"
   },
   {
     "name": "New York Fed EFFR API",
-    "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-10-28&endDate=2026-12-12&type=rate",
-    "publication_date": "latest EFFR observation 2026-12-10; refresh mode: live; last successful retrieval: 2026-12-12T14:01:52.308447+00:00",
+    "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-10-29&endDate=2026-12-13&type=rate",
+    "publication_date": "latest EFFR observation 2026-12-10; refresh mode: live; last successful retrieval: 2026-12-13T12:05:18.977103+00:00",
     "used_for": "Real Policy Proxy using Effective Fed Funds Rate instead of monthly FEDFUNDS.",
     "refresh_mode": "live",
-    "last_successful_fetch": "2026-12-12T14:01:52.308447+00:00"
+    "last_successful_fetch": "2026-12-13T12:05:18.977103+00:00"
   },
   {
     "name": "TradingView SET:MAI daily history",
     "url": "https://www.tradingview.com/symbols/SET-MAI/",
-    "publication_date": "Refresh mode: live; last successful retrieval 2026-12-12T14:02:19.738489+00:00; latest observation 2026-12-11",
+    "publication_date": "Refresh mode: live; last successful retrieval 2026-12-13T12:05:41.188050+00:00; latest observation 2026-12-11",
     "used_for": "mai Index daily price-history chart in Top Watchlist Price Charts."
   },
   {
     "name": "TradingView SET:SET daily history",
     "url": "https://www.tradingview.com/symbols/SET-SET/",
-    "publication_date": "Refresh 2026-12-12 (live); latest exchange session 2026-12-11",
+    "publication_date": "Refresh 2026-12-13 (live); latest exchange session 2026-12-11",
     "used_for": "Completed SET daily observations; official quote kept separate. Reconciliation: session_unresolved."
   },
   {
     "name": "SEC Company Facts API",
     "url": "https://data.sec.gov/api/xbrl/companyfacts/",
-    "publication_date": "Data fetched 2026-12-12",
+    "publication_date": "Data fetched 2026-12-13",
     "used_for": "Quarterly hyperscaler capex, Micron revenue/inventory/capex, and CoreWeave debt/PPE/capex/debt issuance."
   },
   {
@@ -200,21 +206,21 @@
   {
     "name": "Meta Q2 2026 earnings release",
     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/default.aspx",
-    "publication_date": "Published 2026-07-29; refresh mode: live; last successful retrieval: 2026-12-12T14:02:29.389154+00:00",
+    "publication_date": "Published 2026-07-29; refresh mode: live; last successful retrieval: 2026-12-13T12:05:50.858079+00:00",
     "refresh_mode": "live",
-    "last_successful_fetch": "2026-12-12T14:02:29.389154+00:00",
+    "last_successful_fetch": "2026-12-13T12:05:50.858079+00:00",
     "used_for": "Historical META Q2 2026 cash PP&E cross-check ($30.116B). Newer quarters come from freshly fetched SEC Company Facts; this historical release never replaces them."
   },
   {
     "name": "Silicon Data official H100 rental index",
     "url": "https://www.silicondata.com/products/silicon-index/h100",
-    "publication_date": "Observations through 2026-12-11; refresh mode: live",
+    "publication_date": "Observations through 2026-12-12; refresh mode: live",
     "used_for": "Published dated GPU rental readings, accumulated without deleting prior observations; not licensed full history."
   },
   {
     "name": "Silicon Data official B200 rental index",
     "url": "https://www.silicondata.com/products/silicon-index/b200",
-    "publication_date": "Observations through 2026-12-11; refresh mode: live",
+    "publication_date": "Observations through 2026-12-12; refresh mode: live",
     "used_for": "Published dated GPU rental readings, accumulated without deleting prior observations; not licensed full history."
   },
   {
@@ -264,65 +270,5 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
     "publication_date": "Published 2026-10-28; quarter ended 2026-09-30; refresh mode: live",
     "used_for": "GOOGL quarterly cash PP&E from the official cash-flow table, separated from YTD and guidance; reconciled to Company Facts when available."
-  },
-  {
-    "name": "Yahoo daily history: ACWI",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ACWI?range=3mo&interval=1d",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Yahoo daily history: CIBR",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CIBR?range=3mo&interval=1d",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Nasdaq daily history: EWY",
-    "url": "https://api.nasdaq.com/api/quote/EWY/historical?assetclass=etf&fromdate=2026-11-16&todate=2026-12-11&limit=100",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Yahoo daily history: FEZ",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/FEZ?range=3mo&interval=1d",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Nasdaq daily history: FXI",
-    "url": "https://api.nasdaq.com/api/quote/FXI/historical?assetclass=etf&fromdate=2026-11-16&todate=2026-12-11&limit=100",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Nasdaq daily history: IGV",
-    "url": "https://api.nasdaq.com/api/quote/IGV/historical?assetclass=etf&fromdate=2026-11-16&todate=2026-12-11&limit=100",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Nasdaq daily history: MCHI",
-    "url": "https://api.nasdaq.com/api/quote/MCHI/historical?assetclass=etf&fromdate=2026-11-16&todate=2026-12-11&limit=100",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Yahoo daily history: SKYY",
-    "url": "https://finance.yahoo.com/quote/SKYY/history/",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Nasdaq daily history: XLB",
-    "url": "https://api.nasdaq.com/api/quote/XLB/historical?assetclass=etf&fromdate=2026-11-16&todate=2026-12-11&limit=100",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
-  },
-  {
-    "name": "Yahoo daily history: XLRE",
-    "url": "https://finance.yahoo.com/quote/XLRE/history/",
-    "publication_date": "2026-11-24 to 2026-12-11",
-    "used_for": "Close and volume for heat metrics, combined with Nasdaq history through 2026-11-23."
   }
 ]
