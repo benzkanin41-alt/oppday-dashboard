@@ -2,63 +2,63 @@
   "fetch_status": {
     "VIX_History.csv": {
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "attempted_at": "2026-12-14T12:51:59.015059+00:00",
-      "last_successful_fetch": "2026-12-14T12:51:59.015059+00:00",
+      "attempted_at": "2026-12-15T18:43:57.648095+00:00",
+      "last_successful_fetch": "2026-12-15T18:43:57.648095+00:00",
       "mode": "live"
     },
     "DGS10.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "attempted_at": "2026-12-14T12:51:59.323474+00:00",
-      "last_successful_fetch": "2026-12-14T12:51:59.323474+00:00",
+      "attempted_at": "2026-12-15T18:43:57.958986+00:00",
+      "last_successful_fetch": "2026-12-15T18:43:57.958986+00:00",
       "mode": "live"
     },
     "DGS2.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "attempted_at": "2026-12-14T12:52:07.499381+00:00",
-      "last_successful_fetch": "2026-12-14T12:52:07.499381+00:00",
+      "attempted_at": "2026-12-15T18:44:08.187184+00:00",
+      "last_successful_fetch": "2026-12-15T18:44:08.187184+00:00",
       "mode": "live"
     },
     "treasury_yield_curve_2026.xml": {
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "attempted_at": "2026-12-14T12:52:20.727069+00:00",
-      "last_successful_fetch": "2026-12-14T12:52:20.727069+00:00",
+      "attempted_at": "2026-12-15T18:44:19.846624+00:00",
+      "last_successful_fetch": "2026-12-15T18:44:19.846624+00:00",
       "mode": "live"
     },
     "EFFR.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR",
-      "attempted_at": "2026-12-14T12:52:20.957888+00:00",
-      "last_successful_fetch": "2026-12-14T12:52:20.957888+00:00",
+      "attempted_at": "2026-12-15T18:44:20.045626+00:00",
+      "last_successful_fetch": "2026-12-15T18:44:20.045626+00:00",
       "mode": "live"
     },
     "nyfed_effr_latest.json": {
-      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-10-30&endDate=2026-12-14&type=rate",
-      "attempted_at": "2026-12-14T12:52:31.071195+00:00",
-      "last_successful_fetch": "2026-12-14T12:52:31.071195+00:00",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-10-31&endDate=2026-12-15&type=rate",
+      "attempted_at": "2026-12-15T18:44:29.204119+00:00",
+      "last_successful_fetch": "2026-12-15T18:44:29.204119+00:00",
       "mode": "live"
     },
     "T10YIE.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
-      "attempted_at": "2026-12-14T12:52:31.425728+00:00",
-      "last_successful_fetch": "2026-12-14T12:52:31.425728+00:00",
+      "attempted_at": "2026-12-15T18:44:29.718877+00:00",
+      "last_successful_fetch": "2026-12-15T18:44:29.718877+00:00",
       "mode": "live"
     }
   },
   "cboe_vix": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
   },
   "treasury_curve_10y2y": {
-    "date": "2026-12-11",
-    "feed_updated": "2026-12-11T20:45:44Z",
+    "date": "2026-12-14",
+    "feed_updated": "2026-12-14T20:52:05Z",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
   },
   "nyfed_effr": {
-    "date": "2026-12-10"
+    "date": "2026-12-14"
   },
   "fred_t10yie": {
-    "date": "2026-12-11"
+    "date": "2026-12-14"
   },
   "real_policy_proxy": {
-    "date": "2026-12-10"
+    "date": "2026-12-14"
   }
 }
