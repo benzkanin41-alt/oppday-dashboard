@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-16 01:45:16 Bangkok",
+  "snapshot_generated_at": "2026-12-16 18:20:20 Bangkok",
   "prices": {
     "IBB": {
       "label": "Nasdaq theme: Biotechnology",
@@ -119875,6 +119875,10 @@
         {
           "date": "2026-12-15",
           "value": 6008.299805
+        },
+        {
+          "date": "2026-12-16",
+          "value": 5959.600098
         }
       ]
     },
@@ -217015,6 +217019,10 @@
         {
           "date": "2026-12-14",
           "value": 5131.240234
+        },
+        {
+          "date": "2026-12-16",
+          "value": 5039.689941
         }
       ]
     },
@@ -217024,7 +217032,7 @@
       "chart_symbol": "^SET.BK",
       "source": "SET Index daily history: Yahoo Finance plus TradingView SET:SET; official quote separate",
       "source_url": "https://finance.yahoo.com/quote/%5ESET.BK/history",
-      "note": "Completed daily history through 2026-12-15; official SET quote retained separately at 2026-12-16 01:39:22 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-15; official SET quote retained separately at 2026-12-16 03:20:09 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "points": [
         {
           "date": "1996-12-11",
@@ -254646,12 +254654,12 @@
       "chart_symbol": "SET:MAI",
       "source": "TradingView chart history for SET:MAI",
       "source_url": "https://www.tradingview.com/symbols/SET-MAI/",
-      "note": "Completed daily history through 2026-12-15; official SET quote retained separately at 2026-12-16 01:39:22 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-15; official SET quote retained separately at 2026-12-16 03:20:09 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "history_fetch_mode": "live",
       "history_fetch_status": {
         "mode": "live",
-        "fetched_at": "2026-12-15T18:44:56.685715+00:00",
-        "attempted_at": "2026-12-15T18:44:56.685715+00:00"
+        "fetched_at": "2026-12-16T11:19:56.938459+00:00",
+        "attempted_at": "2026-12-16T11:19:56.938459+00:00"
       },
       "market_session_date": "2026-12-15",
       "points": [
@@ -446192,6 +446200,10 @@
         {
           "date": "2026-12-14",
           "value": 58683.558594
+        },
+        {
+          "date": "2026-12-16",
+          "value": 58033.109375
         }
       ]
     },
@@ -474742,6 +474754,10 @@
         {
           "date": "2026-12-14",
           "value": 3632.584961
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3622.138916
         }
       ]
     },
@@ -511232,6 +511248,10 @@
         {
           "date": "2026-12-14",
           "value": 22332.369141
+        },
+        {
+          "date": "2026-12-16",
+          "value": 21956.810547
         }
       ]
     },
@@ -530122,6 +530142,10 @@
         {
           "date": "2026-12-14",
           "value": 25931.5
+        },
+        {
+          "date": "2026-12-16",
+          "value": 25666.699219
         }
       ]
     },
@@ -772136,11 +772160,11 @@
       "label": "U.S. Treasury Daily Treasury Rates",
       "source": "FRED historical series plus U.S. Treasury official daily XML for current year/latest",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "latest": {
-        "2Y": 4.72,
-        "5Y": 4.7,
-        "10Y": 4.86,
+        "2Y": 4.67,
+        "5Y": 4.66,
+        "10Y": 4.84,
         "30Y": 5.24
       },
       "history": [
@@ -836844,6 +836868,13 @@
           "5Y": 4.7,
           "10Y": 4.86,
           "30Y": 5.24
+        },
+        {
+          "date": "2026-12-15",
+          "2Y": 4.67,
+          "5Y": 4.66,
+          "10Y": 4.84,
+          "30Y": 5.24
         }
       ]
     },
@@ -872134,23 +872165,23 @@
           "value": 12.033,
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "form": "10-Q",
-          "filed": "2025-12-11",
-          "accn": "0001193125-25-315925",
+          "filed": "2026-12-15",
+          "accn": "0001193125-26-497485",
           "basis": "Adjacent YTD difference",
           "derived_from": [
             {
               "start": "2025-06-01",
               "end": "2025-11-30",
               "val": 20535000000,
-              "filed": "2025-12-11",
-              "accn": "0001193125-25-315925"
+              "filed": "2026-12-15",
+              "accn": "0001193125-26-497485"
             },
             {
               "start": "2025-06-01",
               "end": "2025-08-31",
               "val": 8502000000,
-              "filed": "2025-09-10",
-              "accn": "0001193125-25-200095"
+              "filed": "2026-09-11",
+              "accn": "0001193125-26-389274"
             }
           ]
         },
@@ -872216,6 +872247,32 @@
           "accn": "0001193125-26-389274",
           "basis": "Reported quarter",
           "derived_from": [
+            {
+              "start": "2026-06-01",
+              "end": "2026-08-31",
+              "val": 28499000000,
+              "filed": "2026-09-11",
+              "accn": "0001193125-26-389274"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "period_start": "2026-09-01",
+          "value": 30.825,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "form": "10-Q",
+          "filed": "2026-12-15",
+          "accn": "0001193125-26-497485",
+          "basis": "Adjacent YTD difference",
+          "derived_from": [
+            {
+              "start": "2026-06-01",
+              "end": "2026-11-30",
+              "val": 59324000000,
+              "filed": "2026-12-15",
+              "accn": "0001193125-26-497485"
+            },
             {
               "start": "2026-06-01",
               "end": "2026-08-31",
@@ -873999,6 +874056,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3.2,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "NeoCloud B200": [
@@ -874646,6 +874710,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/b200",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 7.55,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/b200",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "Hyperscaler H100": [
@@ -875283,6 +875354,13 @@
         {
           "date": "2026-12-14",
           "value": 7.06,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 7.14,
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
