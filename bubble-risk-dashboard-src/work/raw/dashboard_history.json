@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-19 11:14:19 Bangkok",
+  "snapshot_generated_at": "2026-12-19 21:38:44 Bangkok",
   "prices": {
     "IBB": {
       "label": "Nasdaq theme: Biotechnology",
@@ -217148,7 +217148,7 @@
       "chart_symbol": "^SET.BK",
       "source": "SET Index daily history: Yahoo Finance plus TradingView SET:SET; official quote separate",
       "source_url": "https://finance.yahoo.com/quote/%5ESET.BK/history",
-      "note": "Completed daily history through 2026-12-18; official SET quote retained separately at 2026-12-19 03:20:11 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-18; official SET quote retained separately at 2026-12-19 03:20:11 Bangkok. Quote/history reconciliation: matched_completed. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "points": [
         {
           "date": "1996-12-11",
@@ -254802,7 +254802,7 @@
       "chart_symbol": "SET:MAI",
       "source": "TradingView chart history for SET:MAI",
       "source_url": "https://www.tradingview.com/symbols/SET-MAI/",
-      "note": "Completed daily history through 2026-12-18; official SET quote retained separately at 2026-12-19 03:20:11 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-18; official SET quote retained separately at 2026-12-19 03:20:11 Bangkok. Quote/history reconciliation: matched_completed. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "history_fetch_mode": "live",
       "history_fetch_status": {
         "mode": "live",
@@ -837274,14 +837274,14 @@
     "Thailand": {
       "country": "Thailand",
       "label": "Thailand Government Bond Yield Curve",
-      "source": "ThaiBMA",
-      "source_url": "https://www.thaibma.or.th/EN/Market/YieldCurve/Government.aspx",
-      "as_of": null,
+      "source": "ThaiBMA Government Bond Yield Curve / Daily Market Summary",
+      "source_url": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-18",
+      "as_of": "2026-12-18",
       "latest": {
-        "2Y": null,
-        "5Y": null,
-        "10Y": null,
-        "30Y": null
+        "2Y": 1.259031,
+        "5Y": 1.533314,
+        "10Y": 1.981215,
+        "30Y": 3.110084
       },
       "history": [
         {
@@ -871611,6 +871611,361 @@
           "5Y": 1.596387,
           "10Y": 2.046783,
           "30Y": 3.197169
+        },
+        {
+          "date": "2026-11-19",
+          "2Y": 1.212496,
+          "5Y": 1.599013,
+          "10Y": 2.036608,
+          "30Y": 3.187637
+        },
+        {
+          "date": "2026-11-20",
+          "2Y": 1.214218,
+          "5Y": 1.593811,
+          "10Y": 2.027985,
+          "30Y": 3.175583
+        },
+        {
+          "date": "2026-11-23",
+          "2Y": 1.207206,
+          "5Y": 1.584723,
+          "10Y": 2.014358,
+          "30Y": 3.166063
+        },
+        {
+          "date": "2026-11-24",
+          "2Y": 1.20308,
+          "5Y": 1.576877,
+          "10Y": 2.004418,
+          "30Y": 3.140754
+        },
+        {
+          "date": "2026-11-25",
+          "2Y": 1.195288,
+          "5Y": 1.545965,
+          "10Y": 1.958119,
+          "30Y": 3.11396
+        },
+        {
+          "date": "2026-11-26",
+          "2Y": 1.198247,
+          "5Y": 1.572337,
+          "10Y": 1.996162,
+          "30Y": 3.140442
+        },
+        {
+          "date": "2026-11-27",
+          "2Y": 1.209489,
+          "5Y": 1.581075,
+          "10Y": 2.002523,
+          "30Y": 3.1471
+        },
+        {
+          "date": "2026-11-30",
+          "2Y": 1.209825,
+          "5Y": 1.581569,
+          "10Y": 1.994829,
+          "30Y": 3.146864
+        },
+        {
+          "date": "2026-12-01",
+          "2Y": 1.20766,
+          "5Y": 1.579078,
+          "10Y": 1.972654,
+          "30Y": 3.142957
+        },
+        {
+          "date": "2026-12-02",
+          "2Y": 1.211617,
+          "5Y": 1.589064,
+          "10Y": 1.987671,
+          "30Y": 3.151956
+        },
+        {
+          "date": "2026-12-03",
+          "2Y": 1.217246,
+          "5Y": 1.584891,
+          "10Y": 1.992628,
+          "30Y": 3.15076
+        },
+        {
+          "date": "2026-12-04",
+          "2Y": 1.215893,
+          "5Y": 1.576222,
+          "10Y": 1.982107,
+          "30Y": 3.139694
+        },
+        {
+          "date": "2026-12-08",
+          "2Y": 1.211415,
+          "5Y": 1.550067,
+          "10Y": 1.954043,
+          "30Y": 3.111509
+        },
+        {
+          "date": "2026-12-09",
+          "2Y": 1.221078,
+          "5Y": 1.548526,
+          "10Y": 1.959296,
+          "30Y": 3.109547
+        },
+        {
+          "date": "2026-12-11",
+          "2Y": 1.235023,
+          "5Y": 1.527558,
+          "10Y": 1.947913,
+          "30Y": 3.112181
+        },
+        {
+          "date": "2026-12-14",
+          "2Y": 1.248851,
+          "5Y": 1.528021,
+          "10Y": 1.957474,
+          "30Y": 3.114732
+        },
+        {
+          "date": "2026-12-15",
+          "2Y": 1.255527,
+          "5Y": 1.527554,
+          "10Y": 1.961543,
+          "30Y": 3.113925
+        },
+        {
+          "date": "2026-12-17",
+          "2Y": 1.254667,
+          "5Y": 1.525131,
+          "10Y": 1.965911,
+          "30Y": 3.110251
+        },
+        {
+          "date": "2026-12-18",
+          "2Y": 1.259031,
+          "5Y": 1.533314,
+          "10Y": 1.981215,
+          "30Y": 3.110084
+        }
+      ],
+      "daily_provenance": [
+        {
+          "row": {
+            "date": "2026-11-18",
+            "2Y": 1.210259,
+            "5Y": 1.596387,
+            "10Y": 2.046783,
+            "30Y": 3.197169
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-18",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-11-19",
+            "2Y": 1.212496,
+            "5Y": 1.599013,
+            "10Y": 2.036608,
+            "30Y": 3.187637
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-19",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-11-20",
+            "2Y": 1.214218,
+            "5Y": 1.593811,
+            "10Y": 2.027985,
+            "30Y": 3.175583
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-20",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-11-23",
+            "2Y": 1.207206,
+            "5Y": 1.584723,
+            "10Y": 2.014358,
+            "30Y": 3.166063
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-23",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-11-24",
+            "2Y": 1.20308,
+            "5Y": 1.576877,
+            "10Y": 2.004418,
+            "30Y": 3.140754
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-24",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-11-25",
+            "2Y": 1.195288,
+            "5Y": 1.545965,
+            "10Y": 1.958119,
+            "30Y": 3.11396
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-26",
+          "field": "GovUs"
+        },
+        {
+          "row": {
+            "date": "2026-11-26",
+            "2Y": 1.198247,
+            "5Y": 1.572337,
+            "10Y": 1.996162,
+            "30Y": 3.140442
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-26",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-11-27",
+            "2Y": 1.209489,
+            "5Y": 1.581075,
+            "10Y": 2.002523,
+            "30Y": 3.1471
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-27",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-11-30",
+            "2Y": 1.209825,
+            "5Y": 1.581569,
+            "10Y": 1.994829,
+            "30Y": 3.146864
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-11-30",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-01",
+            "2Y": 1.20766,
+            "5Y": 1.579078,
+            "10Y": 1.972654,
+            "30Y": 3.142957
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-01",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-02",
+            "2Y": 1.211617,
+            "5Y": 1.589064,
+            "10Y": 1.987671,
+            "30Y": 3.151956
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-02",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-03",
+            "2Y": 1.217246,
+            "5Y": 1.584891,
+            "10Y": 1.992628,
+            "30Y": 3.15076
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-03",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-04",
+            "2Y": 1.215893,
+            "5Y": 1.576222,
+            "10Y": 1.982107,
+            "30Y": 3.139694
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-04",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-08",
+            "2Y": 1.211415,
+            "5Y": 1.550067,
+            "10Y": 1.954043,
+            "30Y": 3.111509
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-08",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-09",
+            "2Y": 1.221078,
+            "5Y": 1.548526,
+            "10Y": 1.959296,
+            "30Y": 3.109547
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-09",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-11",
+            "2Y": 1.235023,
+            "5Y": 1.527558,
+            "10Y": 1.947913,
+            "30Y": 3.112181
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-11",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-14",
+            "2Y": 1.248851,
+            "5Y": 1.528021,
+            "10Y": 1.957474,
+            "30Y": 3.114732
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-14",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-15",
+            "2Y": 1.255527,
+            "5Y": 1.527554,
+            "10Y": 1.961543,
+            "30Y": 3.113925
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-15",
+          "field": "GovYC"
+        },
+        {
+          "row": {
+            "date": "2026-12-17",
+            "2Y": 1.254667,
+            "5Y": 1.525131,
+            "10Y": 1.965911,
+            "30Y": 3.110251
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-18",
+          "field": "GovUs"
+        },
+        {
+          "row": {
+            "date": "2026-12-18",
+            "2Y": 1.259031,
+            "5Y": 1.533314,
+            "10Y": 1.981215,
+            "30Y": 3.110084
+          },
+          "source": "https://ibondx.thaibma.or.th/api/daily/dailysummary?asof=2026-12-18",
+          "field": "GovYC"
         }
       ]
     }
