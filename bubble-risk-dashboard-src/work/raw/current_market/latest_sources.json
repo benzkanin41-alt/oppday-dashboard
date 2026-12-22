@@ -2,66 +2,63 @@
   "fetch_status": {
     "VIX_History.csv": {
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "attempted_at": "2026-12-21T04:23:03.200004+00:00",
-      "last_successful_fetch": "2026-12-21T04:23:03.200004+00:00",
+      "attempted_at": "2026-12-22T05:50:12.426482+00:00",
+      "last_successful_fetch": "2026-12-22T05:50:12.426482+00:00",
       "mode": "live"
     },
     "DGS10.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "attempted_at": "2026-12-21T04:23:03.537535+00:00",
-      "last_successful_fetch": "2026-12-19T04:12:57.185358+00:00",
-      "mode": "cache",
-      "error": "curl: (22) The requested URL returned error: 403"
+      "attempted_at": "2026-12-22T05:50:12.718182+00:00",
+      "last_successful_fetch": "2026-12-22T05:50:12.718182+00:00",
+      "mode": "live"
     },
     "DGS2.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "attempted_at": "2026-12-21T04:23:13.743243+00:00",
-      "last_successful_fetch": "2026-12-21T04:23:13.743243+00:00",
+      "attempted_at": "2026-12-22T05:50:12.912180+00:00",
+      "last_successful_fetch": "2026-12-22T05:50:12.912180+00:00",
       "mode": "live"
     },
     "treasury_yield_curve_2026.xml": {
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "attempted_at": "2026-12-21T04:23:25.888620+00:00",
-      "last_successful_fetch": "2026-12-21T04:23:25.888620+00:00",
+      "attempted_at": "2026-12-22T05:50:14.915200+00:00",
+      "last_successful_fetch": "2026-12-22T05:50:14.915200+00:00",
       "mode": "live"
     },
     "EFFR.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR",
-      "attempted_at": "2026-12-21T04:23:26.111443+00:00",
-      "last_successful_fetch": "2026-12-18T04:18:42.204526+00:00",
-      "mode": "cache",
-      "error": "curl: (22) The requested URL returned error: 403"
+      "attempted_at": "2026-12-22T05:50:15.106405+00:00",
+      "last_successful_fetch": "2026-12-22T05:50:15.106405+00:00",
+      "mode": "live"
     },
     "nyfed_effr_latest.json": {
-      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-06&endDate=2026-12-21&type=rate",
-      "attempted_at": "2026-12-21T04:23:35.235986+00:00",
-      "last_successful_fetch": "2026-12-21T04:23:35.235986+00:00",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-07&endDate=2026-12-22&type=rate",
+      "attempted_at": "2026-12-22T05:50:15.188284+00:00",
+      "last_successful_fetch": "2026-12-22T05:50:15.188284+00:00",
       "mode": "live"
     },
     "T10YIE.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
-      "attempted_at": "2026-12-21T04:23:35.654252+00:00",
-      "last_successful_fetch": "2026-12-19T04:13:28.668963+00:00",
-      "mode": "cache",
-      "error": "curl: (22) The requested URL returned error: 403"
+      "attempted_at": "2026-12-22T05:50:15.705869+00:00",
+      "last_successful_fetch": "2026-12-22T05:50:15.705869+00:00",
+      "mode": "live"
     }
   },
   "cboe_vix": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
   },
   "treasury_curve_10y2y": {
-    "date": "2026-12-18",
-    "feed_updated": "2026-12-18T20:49:18Z",
+    "date": "2026-12-21",
+    "feed_updated": "2026-12-21T20:48:11Z",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
   },
   "nyfed_effr": {
-    "date": "2026-12-17"
-  },
-  "fred_t10yie": {
     "date": "2026-12-18"
   },
+  "fred_t10yie": {
+    "date": "2026-12-21"
+  },
   "real_policy_proxy": {
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   }
 }
