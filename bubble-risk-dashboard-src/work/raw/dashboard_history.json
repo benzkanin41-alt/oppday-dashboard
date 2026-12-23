@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-22 12:50:44 Bangkok",
+  "snapshot_generated_at": "2026-12-23 12:05:20 Bangkok",
   "prices": {
     "IBB": {
       "label": "Nasdaq theme: Biotechnology",
@@ -217183,6 +217183,10 @@
         {
           "date": "2026-12-22",
           "value": 5163.350098
+        },
+        {
+          "date": "2026-12-23",
+          "value": 5212.620117
         }
       ]
     },
@@ -217192,7 +217196,7 @@
       "chart_symbol": "^SET.BK",
       "source": "SET Index daily history: Yahoo Finance plus TradingView SET:SET; official quote separate",
       "source_url": "https://finance.yahoo.com/quote/%5ESET.BK/history",
-      "note": "Completed daily history through 2026-12-21; official SET quote retained separately at 2026-12-22 12:49:17 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-22; official SET quote retained separately at 2026-12-23 12:02:46 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "points": [
         {
           "date": "1996-12-11",
@@ -254763,6 +254767,18 @@
           "source_url": "https://www.tradingview.com/symbols/SET-SET/",
           "source_kind": "TradingView daily SET Index history",
           "completed_session": true
+        },
+        {
+          "date": "2026-12-22",
+          "value": 1454.66,
+          "open": 1450.05,
+          "high": 1458.59,
+          "low": 1449.81,
+          "close": 1454.66,
+          "volume": null,
+          "source_url": "https://www.tradingview.com/symbols/SET-SET/",
+          "source_kind": "TradingView daily SET Index history",
+          "completed_session": true
         }
       ],
       "provisional_points": [
@@ -254849,16 +254865,20 @@
         {
           "date": "2026-12-22",
           "value": 1453.900024
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1455.22998
         }
       ],
-      "completed_through": "2026-12-21",
+      "completed_through": "2026-12-22",
       "source_urls": [
         "https://finance.yahoo.com/quote/%5ESET.BK/history",
         "https://www.tradingview.com/symbols/SET-SET/",
         "https://www.set.or.th/en/market/index/set/overview"
       ],
       "history_fetch_mode": "live",
-      "market_session_date": "2026-12-21"
+      "market_session_date": "2026-12-22"
     },
     "mai": {
       "label": "mai Index",
@@ -254866,14 +254886,14 @@
       "chart_symbol": "SET:MAI",
       "source": "TradingView chart history for SET:MAI",
       "source_url": "https://www.tradingview.com/symbols/SET-MAI/",
-      "note": "Completed daily history through 2026-12-21; official SET quote retained separately at 2026-12-22 12:49:17 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-22; official SET quote retained separately at 2026-12-23 12:02:46 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "history_fetch_mode": "live",
       "history_fetch_status": {
         "mode": "live",
-        "fetched_at": "2026-12-22T05:50:27.736197+00:00",
-        "attempted_at": "2026-12-22T05:50:27.736197+00:00"
+        "fetched_at": "2026-12-23T05:05:02.029165+00:00",
+        "attempted_at": "2026-12-23T05:05:02.029165+00:00"
       },
-      "market_session_date": "2026-12-21",
+      "market_session_date": "2026-12-22",
       "points": [
         {
           "date": "2004-08-10",
@@ -276522,6 +276542,10 @@
         {
           "date": "2026-12-21",
           "value": 206.03
+        },
+        {
+          "date": "2026-12-22",
+          "value": 205.53
         }
       ]
     },
@@ -446512,6 +446536,10 @@
         {
           "date": "2026-12-22",
           "value": 61042.5
+        },
+        {
+          "date": "2026-12-23",
+          "value": 60381.039062
         }
       ]
     },
@@ -475086,6 +475114,10 @@
         {
           "date": "2026-12-22",
           "value": 3609.602539
+        },
+        {
+          "date": "2026-12-23",
+          "value": 3591.560547
         }
       ]
     },
@@ -511600,6 +511632,10 @@
         {
           "date": "2026-12-22",
           "value": 22301.699219
+        },
+        {
+          "date": "2026-12-23",
+          "value": 22707.789062
         }
       ]
     },
@@ -530514,6 +530550,10 @@
         {
           "date": "2026-12-22",
           "value": 25391.650391
+        },
+        {
+          "date": "2026-12-23",
+          "value": 25345.349609
         }
       ]
     },
@@ -772688,9 +772728,9 @@
       "label": "U.S. Treasury Daily Treasury Rates",
       "source": "FRED historical series plus U.S. Treasury official daily XML for current year/latest",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "latest": {
-        "2Y": 4.86,
+        "2Y": 4.85,
         "5Y": 4.86,
         "10Y": 5.02,
         "30Y": 5.41
@@ -837431,6 +837471,13 @@
           "5Y": 4.86,
           "10Y": 5.02,
           "30Y": 5.41
+        },
+        {
+          "date": "2026-12-22",
+          "2Y": 4.85,
+          "5Y": 4.86,
+          "10Y": 5.02,
+          "30Y": 5.41
         }
       ]
     },
@@ -874840,6 +874887,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 3.2,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "NeoCloud B200": [
@@ -875536,6 +875590,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/b200",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 7.52,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/b200",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "Hyperscaler H100": [
@@ -876225,6 +876286,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 7.13,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ]
     },
@@ -876576,6 +876644,16 @@
       "original_point": {
         "date": "2026-12-22",
         "value": 1453.900024
+      },
+      "market_session_date": null,
+      "source_url": "https://www.tradingview.com/symbols/SET-SET/",
+      "reason": "Unverified or intraday daily bar retained separately; requires a completed-session source replacement."
+    },
+    {
+      "symbol": "SET",
+      "original_point": {
+        "date": "2026-12-23",
+        "value": 1455.22998
       },
       "market_session_date": null,
       "source_url": "https://www.tradingview.com/symbols/SET-SET/",
