@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-23 12:05:20 Bangkok",
-  "data_anchor": "2026-12-22",
+  "generated_at": "2026-12-24 12:10:17 Bangkok",
+  "data_anchor": "2026-12-23",
   "overall": {
-    "score": 55.288710851402264,
+    "score": 56.27991085140226,
     "band": "Warm",
-    "driver": "Top live driver in this build: sentiment (63/100).",
+    "driver": "Top live driver in this build: sentiment (72/100).",
     "price_score": 50.34486758922671,
     "sector_score": 53.81737139048069,
     "theme_score": 55.33960008270973,
-    "credit_liquidity_score": 58.902019629768986
+    "credit_liquidity_score": 58.853686296435654
   },
   "confidence": {
     "score": 62.5,
     "summary": "5/8 source groups live; gaps are listed below. Thailand SET/mai and U.S./Thailand 2Y/5Y/10Y/30Y curves added in v0.2."
   },
   "macro": {
-    "vix": 17.35,
-    "vix_as_of": "2026-12-22",
-    "hy_oas": 3.57,
-    "hy_oas_as_of": "2026-12-21",
+    "vix": 15.68,
+    "vix_as_of": "2026-12-23",
+    "hy_oas": 3.58,
+    "hy_oas_as_of": "2026-12-22",
     "yield_curve_10y_2y": 0.16999999999999993,
-    "yield_curve_as_of": "2026-12-22",
+    "yield_curve_as_of": "2026-12-23",
     "fedfunds": 3.88,
-    "breakeven_10y": 2.16,
-    "real_policy_proxy": 1.9899999999999998,
+    "breakeven_10y": 2.17,
+    "real_policy_proxy": 1.9799999999999995,
     "fed_assets_1y_change": 2.9407059262046342,
-    "sentiment_score": 63.24999999999999,
-    "credit_score": 69.26,
-    "macro_liquidity_score": 48.544039259537975,
-    "real_policy_as_of": "2026-12-21",
+    "sentiment_score": 71.6,
+    "credit_score": 69.10666666666667,
+    "macro_liquidity_score": 48.60070592620463,
+    "real_policy_as_of": "2026-12-22",
     "fed_assets_as_of": "2026-12-16"
   },
   "indices": [
@@ -777,7 +777,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache",
       "valuation": {
         "forward_pe": 20.59
@@ -1528,7 +1528,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/QQQ/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/QQQ/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -2276,7 +2276,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/IWM/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/IWM/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -3024,7 +3024,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/FEZ/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/FEZ/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -3772,7 +3772,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/VGK/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/VGK/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -4520,7 +4520,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/EWJ/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/EWJ/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -5268,7 +5268,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/MCHI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/MCHI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -6016,7 +6016,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/FXI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/FXI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -6764,7 +6764,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/INDA/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/INDA/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -7512,7 +7512,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/EWY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/EWY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -8260,7 +8260,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/ACWI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/ACWI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -8268,29 +8268,17 @@
       "name": "SET Index",
       "region": "Thailand",
       "bucket": "Index Proxy",
-      "as_of": "2026-12-23 12:02:46 Bangkok",
+      "as_of": "2026-12-24 12:07:32 Bangkok",
       "score": 50.0,
       "metrics": {
-        "as_of": "2026-12-23 12:02:46 Bangkok",
-        "latest": 1454.85,
-        "day_change": 0.19,
-        "day_change_pct": 0.01,
-        "ret_1y": 13.8605801593638,
-        "dist_200dma": -5.2478421340176995,
-        "drawdown_1y": -11.997192931511158,
+        "as_of": "2026-12-24 12:07:32 Bangkok",
+        "latest": 1460.0,
+        "day_change": 6.57,
+        "day_change_pct": 0.45,
+        "ret_1y": 14.010605418804234,
+        "dist_200dma": -5.319856945647361,
+        "drawdown_1y": -12.07160444533173,
         "sparkline": [
-          {
-            "date": "2026-03-23",
-            "value": 1397.34,
-            "open": 1400.33,
-            "high": 1409.81,
-            "low": 1396.11,
-            "close": 1397.34,
-            "volume": null,
-            "source_url": "https://www.tradingview.com/symbols/SET-SET/",
-            "source_kind": "TradingView daily SET Index history",
-            "completed_session": true
-          },
           {
             "date": "2026-03-24",
             "value": 1410.39,
@@ -10438,51 +10426,59 @@
             "source_url": "https://www.tradingview.com/symbols/SET-SET/",
             "source_kind": "TradingView daily SET Index history",
             "completed_session": true
+          },
+          {
+            "date": "2026-12-23",
+            "value": 1453.43,
+            "open": 1452.76,
+            "high": 1458.26,
+            "low": 1449.54,
+            "close": 1453.43,
+            "volume": null,
+            "source_url": "https://www.tradingview.com/symbols/SET-SET/",
+            "source_kind": "TradingView daily SET Index history",
+            "completed_session": true
           }
         ],
-        "history_latest": 1454.66,
-        "history_as_of": "2026-12-22"
+        "history_latest": 1453.43,
+        "history_as_of": "2026-12-23"
       },
       "source_url": "https://www.set.or.th/en/market/index/set/overview",
       "latest_only": true,
       "source_note": "Official SET latest snapshot; historical and valuation adapters are pending.",
       "valuation": {
-        "trailing_pe": 13.52,
+        "trailing_pe": 13.51,
         "forward_pe": null,
-        "eps": 107.59,
-        "source": "SET Market Overview, as of 2026-12-22",
+        "eps": 107.58,
+        "source": "SET Market Overview, as of 2026-12-23",
         "source_url": "https://www.set.or.th/en/market/product/stock/overview"
       },
       "quote_history_reconciliation": {
         "state": "session_unresolved",
-        "history_as_of": "2026-12-22",
-        "history_latest": 1454.66,
+        "history_as_of": "2026-12-23",
+        "history_latest": 1453.43,
         "quote_session_date": null,
         "note": "Daily history and official quote are separate; page-update time is not evidence of the quote's trading session."
       },
-      "history_as_of": "2026-12-22",
-      "history_latest": 1454.66
+      "history_as_of": "2026-12-23",
+      "history_latest": 1453.43
     },
     {
       "symbol": "mai",
       "name": "mai Index",
       "region": "Thailand",
       "bucket": "Index Proxy",
-      "as_of": "2026-12-23 12:02:46 Bangkok",
+      "as_of": "2026-12-24 12:07:32 Bangkok",
       "score": 50.0,
       "metrics": {
-        "as_of": "2026-12-23 12:02:46 Bangkok",
-        "latest": 205.2,
-        "day_change": -0.33,
-        "day_change_pct": -0.16,
-        "ret_1y": -4.391310415406801,
-        "dist_200dma": -6.097923970523156,
-        "drawdown_1y": -11.306261597548872,
+        "as_of": "2026-12-24 12:07:32 Bangkok",
+        "latest": 206.1,
+        "day_change": 1.5,
+        "day_change_pct": 0.73,
+        "ret_1y": -5.295315682281054,
+        "dist_200dma": -6.469832749684046,
+        "drawdown_1y": -11.707590730591633,
         "sparkline": [
-          {
-            "date": "2026-03-23",
-            "value": 214.75
-          },
           {
             "date": "2026-03-24",
             "value": 215.54
@@ -11198,29 +11194,33 @@
           {
             "date": "2026-12-22",
             "value": 205.53
+          },
+          {
+            "date": "2026-12-23",
+            "value": 204.6
           }
         ],
-        "history_as_of": "2026-12-22",
-        "history_latest": 205.53
+        "history_as_of": "2026-12-23",
+        "history_latest": 204.6
       },
       "source_url": "https://www.set.or.th/en/market/index/mai/overview",
-      "source_note": "TradingView SET:MAI completed daily history through 2026-12-22; official quote displayed separately. Reconciliation: session_unresolved. Refresh mode: live; last successful retrieval: 2026-12-23T05:05:02.029165+00:00.",
+      "source_note": "TradingView SET:MAI completed daily history through 2026-12-23; official quote displayed separately. Reconciliation: session_unresolved. Refresh mode: live; last successful retrieval: 2026-12-24T05:09:58.648361+00:00.",
       "valuation": {
-        "trailing_pe": 56.96,
+        "trailing_pe": 56.71,
         "forward_pe": null,
         "eps": 3.61,
-        "source": "SET Market Overview, as of 2026-12-22",
+        "source": "SET Market Overview, as of 2026-12-23",
         "source_url": "https://www.set.or.th/en/market/product/stock/overview"
       },
       "quote_history_reconciliation": {
         "state": "session_unresolved",
-        "history_as_of": "2026-12-22",
-        "history_latest": 205.53,
+        "history_as_of": "2026-12-23",
+        "history_latest": 204.6,
         "quote_session_date": null,
         "note": "Daily history and official quote are separate; page-update time is not evidence of the quote's trading session."
       },
-      "history_as_of": "2026-12-22",
-      "history_latest": 205.53
+      "history_as_of": "2026-12-23",
+      "history_latest": 204.6
     }
   ],
   "sectors": [
@@ -11969,7 +11969,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLK/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLK/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -12717,7 +12717,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLC/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLC/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -13465,7 +13465,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -14213,7 +14213,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLP/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLP/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -14961,7 +14961,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLV/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLV/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -15709,7 +15709,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLF/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLF/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -16457,7 +16457,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -17205,7 +17205,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLE/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLE/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -17953,7 +17953,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLB/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLB/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -18701,7 +18701,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLU/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLU/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -19449,7 +19449,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/XLRE/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLRE/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     }
   ],
@@ -20199,7 +20199,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/SMH/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/SMH/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -20947,7 +20947,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/IGV/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/IGV/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -21695,7 +21695,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/SKYY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/SKYY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -22443,7 +22443,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/CIBR/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/CIBR/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -23191,7 +23191,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/IBB/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/IBB/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     },
     {
@@ -23939,7 +23939,7 @@
           }
         ]
       },
-      "source_url": "https://api.nasdaq.com/api/quote/ARKK/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/ARKK/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "fetch_mode": "cache"
     }
   ],
@@ -24111,7 +24111,7 @@
     {
       "name": "Nasdaq validated cache fallback status",
       "url": "https://api.nasdaq.com/api/quote/{symbol}/historical",
-      "publication_date": "Refresh attempted 2026-12-23; cached observations: SPY through 2026-12-11, QQQ through 2026-12-11, IWM through 2026-12-11, FEZ through 2026-11-09, VGK through 2026-12-11, EWJ through 2026-12-11, MCHI through 2026-12-11, FXI through 2026-12-11, INDA through 2026-12-11, EWY through 2026-12-11, ACWI through 2026-11-09, XLK through 2026-12-11, XLC through 2026-12-11, XLY through 2026-12-11, XLP through 2026-12-11, XLV through 2026-12-11, XLF through 2026-12-11, XLI through 2026-12-11, XLE through 2026-12-11, XLB through 2026-12-11, XLU through 2026-12-11, XLRE through 2026-11-09, SMH through 2026-12-11, IGV through 2026-12-11, SKYY through 2026-11-09, CIBR through 2026-11-09, IBB through 2026-12-11, ARKK through 2026-12-11",
+      "publication_date": "Refresh attempted 2026-12-24; cached observations: SPY through 2026-12-11, QQQ through 2026-12-11, IWM through 2026-12-11, FEZ through 2026-11-09, VGK through 2026-12-11, EWJ through 2026-12-11, MCHI through 2026-12-11, FXI through 2026-12-11, INDA through 2026-12-11, EWY through 2026-12-11, ACWI through 2026-11-09, XLK through 2026-12-11, XLC through 2026-12-11, XLY through 2026-12-11, XLP through 2026-12-11, XLV through 2026-12-11, XLF through 2026-12-11, XLI through 2026-12-11, XLE through 2026-12-11, XLB through 2026-12-11, XLU through 2026-12-11, XLRE through 2026-11-09, SMH through 2026-12-11, IGV through 2026-12-11, SKYY through 2026-11-09, CIBR through 2026-11-09, IBB through 2026-12-11, ARKK through 2026-12-11",
       "used_for": "Preserves complete market/sector/theme coverage when live retrieval fails. These observations are cached, not newly published or real-time quotes."
     },
     {
@@ -24141,7 +24141,7 @@
     {
       "name": "SET Market Overview statistics",
       "url": "https://www.set.or.th/en/market/product/stock/overview",
-      "publication_date": "SET market statistics as of 2026-12-22",
+      "publication_date": "SET market statistics as of 2026-12-23",
       "used_for": "SET and mai trailing P/E, P/BV, market yield, index EPS, and current market statistics."
     },
     {
@@ -24189,43 +24189,43 @@
     {
       "name": "Cboe VIX historical price data",
       "url": "https://www.cboe.com/tradable-products/vix/vix-historical-data",
-      "publication_date": "updated daily; latest observation 2026-12-22; refresh mode: live; last successful retrieval: 2026-12-23T05:04:35.866783+00:00",
+      "publication_date": "updated daily; latest observation 2026-12-23; refresh mode: live; last successful retrieval: 2026-12-24T05:09:32.708466+00:00",
       "used_for": "VIX complacency row and 5-year sparkline in Froth Components.",
       "refresh_mode": "live",
-      "last_successful_fetch": "2026-12-23T05:04:35.866783+00:00"
+      "last_successful_fetch": "2026-12-24T05:09:32.708466+00:00"
     },
     {
       "name": "U.S. Treasury Daily Treasury Rates XML",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "publication_date": "feed updated 2026-12-22T20:47:44Z; latest observation 2026-12-22",
+      "publication_date": "feed updated 2026-12-23T20:44:02Z; latest observation 2026-12-23",
       "used_for": "U.S. 2Y, 5Y, 10Y, and 30Y yield curve current-year observations and latest dashboard point.",
       "refresh_mode": "live",
-      "last_successful_fetch": "2026-12-23T05:04:41.885786+00:00"
+      "last_successful_fetch": "2026-12-24T05:09:38.580775+00:00"
     },
     {
       "name": "New York Fed EFFR API",
-      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-08&endDate=2026-12-23&type=rate",
-      "publication_date": "latest EFFR observation 2026-12-21; refresh mode: live; last successful retrieval: 2026-12-23T05:04:45.453280+00:00",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-09&endDate=2026-12-24&type=rate",
+      "publication_date": "latest EFFR observation 2026-12-22; refresh mode: live; last successful retrieval: 2026-12-24T05:09:41.122779+00:00",
       "used_for": "Real Policy Proxy using Effective Fed Funds Rate instead of monthly FEDFUNDS.",
       "refresh_mode": "live",
-      "last_successful_fetch": "2026-12-23T05:04:45.453280+00:00"
+      "last_successful_fetch": "2026-12-24T05:09:41.122779+00:00"
     },
     {
       "name": "TradingView SET:MAI daily history",
       "url": "https://www.tradingview.com/symbols/SET-MAI/",
-      "publication_date": "Refresh mode: live; last successful retrieval 2026-12-23T05:05:02.029165+00:00; latest observation 2026-12-22",
+      "publication_date": "Refresh mode: live; last successful retrieval 2026-12-24T05:09:58.648361+00:00; latest observation 2026-12-23",
       "used_for": "mai Index daily price-history chart in Top Watchlist Price Charts."
     },
     {
       "name": "TradingView SET:SET daily history",
       "url": "https://www.tradingview.com/symbols/SET-SET/",
-      "publication_date": "Refresh 2026-12-23 (live); latest exchange session 2026-12-22",
+      "publication_date": "Refresh 2026-12-24 (live); latest exchange session 2026-12-23",
       "used_for": "Completed SET daily observations; official quote kept separate. Reconciliation: session_unresolved."
     },
     {
       "name": "SEC Company Facts API",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/",
-      "publication_date": "Data fetched 2026-12-23",
+      "publication_date": "Data fetched 2026-12-24",
       "used_for": "Quarterly hyperscaler capex, Micron revenue/inventory/capex, and CoreWeave debt/PPE/capex/debt issuance."
     },
     {
@@ -24261,21 +24261,21 @@
     {
       "name": "Meta Q2 2026 earnings release",
       "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/default.aspx",
-      "publication_date": "Published 2026-07-29; refresh mode: live; last successful retrieval: 2026-12-23T05:05:11.567769+00:00",
+      "publication_date": "Published 2026-07-29; refresh mode: live; last successful retrieval: 2026-12-24T05:10:07.986769+00:00",
       "refresh_mode": "live",
-      "last_successful_fetch": "2026-12-23T05:05:11.567769+00:00",
+      "last_successful_fetch": "2026-12-24T05:10:07.986769+00:00",
       "used_for": "Historical META Q2 2026 cash PP&E cross-check ($30.116B). Newer quarters come from freshly fetched SEC Company Facts; this historical release never replaces them."
     },
     {
       "name": "Silicon Data official H100 rental index",
       "url": "https://www.silicondata.com/products/silicon-index/h100",
-      "publication_date": "Observations through 2026-12-22; refresh mode: live",
+      "publication_date": "Observations through 2026-12-23; refresh mode: live",
       "used_for": "Published dated GPU rental readings, accumulated without deleting prior observations; not licensed full history."
     },
     {
       "name": "Silicon Data official B200 rental index",
       "url": "https://www.silicondata.com/products/silicon-index/b200",
-      "publication_date": "Observations through 2026-12-22; refresh mode: live",
+      "publication_date": "Observations through 2026-12-23; refresh mode: live",
       "used_for": "Published dated GPU rental readings, accumulated without deleting prior observations; not licensed full history."
     },
     {
@@ -24330,11 +24330,11 @@
   "source_failures": [
     {
       "source": "Nasdaq SPY",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12016 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12013 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq QQQ",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12015 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq IWM",
@@ -24342,7 +24342,7 @@
     },
     {
       "source": "Nasdaq FEZ",
-      "status": "Live refresh failed; retained validated cached history through 2026-11-09. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12004 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-11-09. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12009 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq VGK",
@@ -24350,27 +24350,27 @@
     },
     {
       "source": "Nasdaq EWJ",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12004 milliseconds with 0 bytes received\\r\\n')"
-    },
-    {
-      "source": "Nasdaq MCHI",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
-    },
-    {
-      "source": "Nasdaq FXI",
       "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received\\r\\n')"
     },
     {
-      "source": "Nasdaq INDA",
+      "source": "Nasdaq MCHI",
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
+    },
+    {
+      "source": "Nasdaq FXI",
       "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
     },
     {
+      "source": "Nasdaq INDA",
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
+    },
+    {
       "source": "Nasdaq EWY",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12016 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12005 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq ACWI",
-      "status": "Live refresh failed; retained validated cached history through 2026-11-09. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12010 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-11-09. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq XLK",
@@ -24378,51 +24378,51 @@
     },
     {
       "source": "Nasdaq XLC",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12013 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq XLY",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12006 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq XLP",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12011 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq XLV",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
-    },
-    {
-      "source": "Nasdaq XLF",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
-    },
-    {
-      "source": "Nasdaq XLI",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received\\r\\n')"
-    },
-    {
-      "source": "Nasdaq XLE",
       "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
     },
     {
-      "source": "Nasdaq XLB",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12010 milliseconds with 0 bytes received\\r\\n')"
-    },
-    {
-      "source": "Nasdaq XLU",
+      "source": "Nasdaq XLF",
       "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received\\r\\n')"
     },
     {
-      "source": "Nasdaq XLRE",
-      "status": "Live refresh failed; retained validated cached history through 2026-11-09. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
+      "source": "Nasdaq XLI",
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
     },
     {
-      "source": "Nasdaq SMH",
+      "source": "Nasdaq XLE",
       "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
     },
     {
+      "source": "Nasdaq XLB",
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received\\r\\n')"
+    },
+    {
+      "source": "Nasdaq XLU",
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12008 milliseconds with 0 bytes received\\r\\n')"
+    },
+    {
+      "source": "Nasdaq XLRE",
+      "status": "Live refresh failed; retained validated cached history through 2026-11-09. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received\\r\\n')"
+    },
+    {
+      "source": "Nasdaq SMH",
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
+    },
+    {
       "source": "Nasdaq IGV",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12010 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq SKYY",
@@ -24430,15 +24430,15 @@
     },
     {
       "source": "Nasdaq CIBR",
-      "status": "Live refresh failed; retained validated cached history through 2026-11-09. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-11-09. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12003 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq IBB",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "Nasdaq ARKK",
-      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received\\r\\n')"
+      "status": "Live refresh failed; retained validated cached history through 2026-12-11. RuntimeError('Public-source transport unavailable: curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received\\r\\n')"
     },
     {
       "source": "TradingView Remix MCP integration",
@@ -24503,12 +24503,12 @@
       "label": "U.S. Treasury Daily Treasury Rates",
       "source": "FRED historical series plus U.S. Treasury official daily XML for current year/latest",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "latest": {
-        "2Y": 4.85,
-        "5Y": 4.86,
-        "10Y": 5.02,
-        "30Y": 5.41
+        "2Y": 4.86,
+        "5Y": 4.87,
+        "10Y": 5.03,
+        "30Y": 5.42
       },
       "history": [
         {
@@ -89253,6 +89253,13 @@
           "5Y": 4.86,
           "10Y": 5.02,
           "30Y": 5.41
+        },
+        {
+          "date": "2026-12-23",
+          "2Y": 4.86,
+          "5Y": 4.87,
+          "10Y": 5.03,
+          "30Y": 5.42
         }
       ]
     },
@@ -123770,61 +123777,61 @@
       "symbol": "SPY",
       "name": "S&P 500 proxy",
       "region": "US",
-      "trailing_pe": 22.105698,
-      "forward_pe": 18.95,
+      "trailing_pe": 22.279825,
+      "forward_pe": 18.87,
       "eps": null,
-      "earnings_yield": 4.523720535764127,
-      "ten_year_yield": 5.02,
-      "gap_pp": -0.4962794642358723,
+      "earnings_yield": 4.488365595331202,
+      "ten_year_yield": 5.03,
+      "gap_pp": -0.5416344046687982,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "source_url": "https://finance.yahoo.com/quote/SPY/key-statistics/",
       "status": "Computed from Trailing P/E minus local 10Y yield",
       "forward_source": "State Street SPDR Price/Earnings Ratio FY1",
-      "yield_as_of": "2026-12-22"
+      "yield_as_of": "2026-12-23"
     },
     {
       "symbol": "QQQ",
       "name": "Nasdaq-100 proxy",
       "region": "US",
-      "trailing_pe": 25.134224,
+      "trailing_pe": 25.437326,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 3.978638847175071,
-      "ten_year_yield": 5.02,
-      "gap_pp": -1.0413611528249285,
+      "earnings_yield": 3.931230821981839,
+      "ten_year_yield": 5.03,
+      "gap_pp": -1.0987691780181614,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "source_url": "https://finance.yahoo.com/quote/QQQ/key-statistics/",
       "status": "Computed from Trailing P/E minus local 10Y yield",
       "forward_source": null,
-      "yield_as_of": "2026-12-22"
+      "yield_as_of": "2026-12-23"
     },
     {
       "symbol": "IWM",
       "name": "Russell 2000 proxy",
       "region": "US",
-      "trailing_pe": 13.915104,
+      "trailing_pe": 13.977454,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 7.186435688874478,
-      "ten_year_yield": 5.02,
-      "gap_pp": 2.1664356888744782,
+      "earnings_yield": 7.15437875882117,
+      "ten_year_yield": 5.03,
+      "gap_pp": 2.1243787588211696,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "source_url": "https://finance.yahoo.com/quote/IWM/key-statistics/",
       "status": "Computed from Trailing P/E minus local 10Y yield",
       "forward_source": null,
-      "yield_as_of": "2026-12-22"
+      "yield_as_of": "2026-12-23"
     },
     {
       "symbol": "FEZ",
       "name": "Euro Stoxx 50 proxy",
       "region": "Europe",
-      "trailing_pe": 17.253862,
-      "forward_pe": 15.26,
+      "trailing_pe": 17.377438,
+      "forward_pe": 15.29,
       "eps": null,
-      "earnings_yield": 5.795803861187715,
+      "earnings_yield": 5.7545882195062354,
       "ten_year_yield": null,
       "gap_pp": null,
       "as_of": "2026-11-09",
@@ -123837,10 +123844,10 @@
       "symbol": "VGK",
       "name": "Europe developed proxy",
       "region": "Europe",
-      "trailing_pe": 15.758133,
+      "trailing_pe": 15.874416,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 6.345929432122447,
+      "earnings_yield": 6.29944433861378,
       "ten_year_yield": null,
       "gap_pp": null,
       "as_of": "2026-12-11",
@@ -123853,10 +123860,10 @@
       "symbol": "EWJ",
       "name": "Japan proxy",
       "region": "Japan",
-      "trailing_pe": 16.768276,
+      "trailing_pe": 16.839502,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 5.9636422969183,
+      "earnings_yield": 5.938417893830827,
       "ten_year_yield": null,
       "gap_pp": null,
       "as_of": "2026-12-11",
@@ -123869,10 +123876,10 @@
       "symbol": "MCHI",
       "name": "China broad proxy",
       "region": "China/HK",
-      "trailing_pe": 10.871046,
+      "trailing_pe": 10.961445,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 9.198746836320995,
+      "earnings_yield": 9.122884802140595,
       "ten_year_yield": null,
       "gap_pp": null,
       "as_of": "2026-12-11",
@@ -123885,10 +123892,10 @@
       "symbol": "FXI",
       "name": "China large-cap proxy",
       "region": "China/HK",
-      "trailing_pe": 9.268315,
+      "trailing_pe": 9.363375,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 10.789447704356187,
+      "earnings_yield": 10.679909754762573,
       "ten_year_yield": null,
       "gap_pp": null,
       "as_of": "2026-12-11",
@@ -123901,10 +123908,10 @@
       "symbol": "INDA",
       "name": "India proxy",
       "region": "India",
-      "trailing_pe": 23.427942,
+      "trailing_pe": 23.4145,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 4.2684073573342465,
+      "earnings_yield": 4.270857801789489,
       "ten_year_yield": null,
       "gap_pp": null,
       "as_of": "2026-12-11",
@@ -123917,10 +123924,10 @@
       "symbol": "EWY",
       "name": "South Korea proxy",
       "region": "South Korea",
-      "trailing_pe": 5.806904,
+      "trailing_pe": 5.934123,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 17.22088052428626,
+      "earnings_yield": 16.851689794768326,
       "ten_year_yield": null,
       "gap_pp": null,
       "as_of": "2026-12-11",
@@ -123933,10 +123940,10 @@
       "symbol": "ACWI",
       "name": "MSCI ACWI proxy",
       "region": "Global",
-      "trailing_pe": 18.780355,
+      "trailing_pe": 18.929771,
       "forward_pe": null,
       "eps": null,
-      "earnings_yield": 5.324712978002812,
+      "earnings_yield": 5.282684085296119,
       "ten_year_yield": null,
       "gap_pp": null,
       "as_of": "2026-11-09",
@@ -123949,14 +123956,14 @@
       "symbol": "SET",
       "name": "SET Index",
       "region": "Thailand",
-      "trailing_pe": 13.52,
+      "trailing_pe": 13.51,
       "forward_pe": null,
-      "eps": 107.59,
-      "earnings_yield": 7.396449704142012,
+      "eps": 107.58,
+      "earnings_yield": 7.401924500370097,
       "ten_year_yield": null,
       "gap_pp": null,
-      "as_of": "2026-12-23 12:02:46 Bangkok",
-      "source": "SET Market Overview, as of 2026-12-22",
+      "as_of": "2026-12-24 12:07:32 Bangkok",
+      "source": "SET Market Overview, as of 2026-12-23",
       "source_url": "https://www.set.or.th/en/market/product/stock/overview",
       "status": "Valuation is available, but local 10Y yield or forward source is still missing",
       "forward_source": null
@@ -123965,14 +123972,14 @@
       "symbol": "mai",
       "name": "mai Index",
       "region": "Thailand",
-      "trailing_pe": 56.96,
+      "trailing_pe": 56.71,
       "forward_pe": null,
       "eps": 3.61,
-      "earnings_yield": 1.7556179775280898,
+      "earnings_yield": 1.7633574325515782,
       "ten_year_yield": null,
       "gap_pp": null,
-      "as_of": "2026-12-23 12:02:46 Bangkok",
-      "source": "SET Market Overview, as of 2026-12-22",
+      "as_of": "2026-12-24 12:07:32 Bangkok",
+      "source": "SET Market Overview, as of 2026-12-23",
       "source_url": "https://www.set.or.th/en/market/product/stock/overview",
       "status": "Valuation is available, but local 10Y yield or forward source is still missing",
       "forward_source": null
@@ -131435,28 +131442,16 @@
       "region": "Thailand",
       "bucket": "Index Proxy",
       "score": 50.0,
-      "as_of": "2026-12-23 12:02:46 Bangkok",
+      "as_of": "2026-12-24 12:07:32 Bangkok",
       "metrics": {
-        "as_of": "2026-12-23 12:02:46 Bangkok",
-        "latest": 1454.85,
-        "day_change": 0.19,
-        "day_change_pct": 0.01,
-        "ret_1y": 13.8605801593638,
-        "dist_200dma": -5.2478421340176995,
-        "drawdown_1y": -11.997192931511158,
+        "as_of": "2026-12-24 12:07:32 Bangkok",
+        "latest": 1460.0,
+        "day_change": 6.57,
+        "day_change_pct": 0.45,
+        "ret_1y": 14.010605418804234,
+        "dist_200dma": -5.319856945647361,
+        "drawdown_1y": -12.07160444533173,
         "sparkline": [
-          {
-            "date": "2026-03-23",
-            "value": 1397.34,
-            "open": 1400.33,
-            "high": 1409.81,
-            "low": 1396.11,
-            "close": 1397.34,
-            "volume": null,
-            "source_url": "https://www.tradingview.com/symbols/SET-SET/",
-            "source_kind": "TradingView daily SET Index history",
-            "completed_session": true
-          },
           {
             "date": "2026-03-24",
             "value": 1410.39,
@@ -133604,10 +133599,22 @@
             "source_url": "https://www.tradingview.com/symbols/SET-SET/",
             "source_kind": "TradingView daily SET Index history",
             "completed_session": true
+          },
+          {
+            "date": "2026-12-23",
+            "value": 1453.43,
+            "open": 1452.76,
+            "high": 1458.26,
+            "low": 1449.54,
+            "close": 1453.43,
+            "volume": null,
+            "source_url": "https://www.tradingview.com/symbols/SET-SET/",
+            "source_kind": "TradingView daily SET Index history",
+            "completed_session": true
           }
         ],
-        "history_latest": 1454.66,
-        "history_as_of": "2026-12-22"
+        "history_latest": 1453.43,
+        "history_as_of": "2026-12-23"
       }
     },
     {
@@ -133616,20 +133623,16 @@
       "region": "Thailand",
       "bucket": "Index Proxy",
       "score": 50.0,
-      "as_of": "2026-12-23 12:02:46 Bangkok",
+      "as_of": "2026-12-24 12:07:32 Bangkok",
       "metrics": {
-        "as_of": "2026-12-23 12:02:46 Bangkok",
-        "latest": 205.2,
-        "day_change": -0.33,
-        "day_change_pct": -0.16,
-        "ret_1y": -4.391310415406801,
-        "dist_200dma": -6.097923970523156,
-        "drawdown_1y": -11.306261597548872,
+        "as_of": "2026-12-24 12:07:32 Bangkok",
+        "latest": 206.1,
+        "day_change": 1.5,
+        "day_change_pct": 0.73,
+        "ret_1y": -5.295315682281054,
+        "dist_200dma": -6.469832749684046,
+        "drawdown_1y": -11.707590730591633,
         "sparkline": [
-          {
-            "date": "2026-03-23",
-            "value": 214.75
-          },
           {
             "date": "2026-03-24",
             "value": 215.54
@@ -134345,10 +134348,14 @@
           {
             "date": "2026-12-22",
             "value": 205.53
+          },
+          {
+            "date": "2026-12-23",
+            "value": 204.6
           }
         ],
-        "history_as_of": "2026-12-22",
-        "history_latest": 205.53
+        "history_as_of": "2026-12-23",
+        "history_latest": 204.6
       }
     }
   ],
@@ -134357,7 +134364,7 @@
       "label": "Nasdaq theme: Biotechnology",
       "symbol": "IBB",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/IBB/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/IBB/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-03-27",
@@ -135086,7 +135093,7 @@
       "label": "Nasdaq theme: Cybersecurity",
       "symbol": "CIBR",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/CIBR/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/CIBR/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-02-24",
@@ -135815,7 +135822,7 @@
       "label": "Nasdaq theme: Cloud",
       "symbol": "SKYY",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/SKYY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/SKYY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-02-24",
@@ -136544,7 +136551,7 @@
       "label": "MSCI ACWI proxy",
       "symbol": "ACWI",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/ACWI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/ACWI/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-02-24",
@@ -137273,7 +137280,7 @@
       "label": "S&P 500 Health Care",
       "symbol": "XLV",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/XLV/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLV/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-03-27",
@@ -138002,7 +138009,7 @@
       "label": "Euro Stoxx 50 proxy",
       "symbol": "FEZ",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/FEZ/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/FEZ/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-02-24",
@@ -138731,7 +138738,7 @@
       "label": "S&P 500 Real Estate",
       "symbol": "XLRE",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/XLRE/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLRE/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-02-24",
@@ -139460,7 +139467,7 @@
       "label": "S&P 500 Energy",
       "symbol": "XLE",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/XLE/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLE/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-03-27",
@@ -140189,7 +140196,7 @@
       "label": "S&P 500 Consumer Staples",
       "symbol": "XLP",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/XLP/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/XLP/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-03-27",
@@ -140918,7 +140925,7 @@
       "label": "South Korea proxy",
       "symbol": "EWY",
       "source": "Dashboard sparkline fallback",
-      "source_url": "https://api.nasdaq.com/api/quote/EWY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-23&limit=9999",
+      "source_url": "https://api.nasdaq.com/api/quote/EWY/historical?assetclass=etf&fromdate=2021-01-01&todate=2026-12-24&limit=9999",
       "points": [
         {
           "date": "2026-03-27",
@@ -141650,12 +141657,12 @@
       "source_url": "https://www.set.or.th/en/market/index/set/overview",
       "points": [
         {
-          "date": "2026-12-22",
-          "value": 1454.66,
-          "open": 1450.05,
-          "high": 1458.59,
-          "low": 1449.81,
-          "close": 1454.66,
+          "date": "2026-12-23",
+          "value": 1453.43,
+          "open": 1452.76,
+          "high": 1458.26,
+          "low": 1449.54,
+          "close": 1453.43,
           "volume": null,
           "source_url": "https://www.tradingview.com/symbols/SET-SET/",
           "source_kind": "TradingView daily SET Index history",
@@ -141671,8 +141678,8 @@
       "source_url": "https://www.set.or.th/en/market/index/mai/overview",
       "points": [
         {
-          "date": "2026-12-22",
-          "value": 205.53
+          "date": "2026-12-23",
+          "value": 204.6
         }
       ],
       "note": "Completed daily history is separate from the official quote; page-update time does not establish its trading session."
@@ -167698,6 +167705,14 @@
         {
           "date": "2026-12-21",
           "value": 220.979996
+        },
+        {
+          "date": "2026-12-22",
+          "value": 219.479996
+        },
+        {
+          "date": "2026-12-23",
+          "value": 221.470001
         }
       ]
     },
@@ -179240,6 +179255,10 @@
         {
           "date": "2026-12-21",
           "value": 118.0
+        },
+        {
+          "date": "2026-12-22",
+          "value": 116.940002
         }
       ]
     },
@@ -194806,6 +194825,14 @@
         {
           "date": "2026-12-21",
           "value": 161.490005
+        },
+        {
+          "date": "2026-12-22",
+          "value": 160.929993
+        },
+        {
+          "date": "2026-12-23",
+          "value": 161.460007
         }
       ]
     },
@@ -213672,6 +213699,14 @@
         {
           "date": "2026-12-21",
           "value": 150.139999
+        },
+        {
+          "date": "2026-12-22",
+          "value": 149.570007
+        },
+        {
+          "date": "2026-12-23",
+          "value": 150.759995
         }
       ]
     },
@@ -241850,6 +241885,14 @@
         {
           "date": "2026-12-21",
           "value": 178.059998
+        },
+        {
+          "date": "2026-12-22",
+          "value": 178.539993
+        },
+        {
+          "date": "2026-12-23",
+          "value": 179.759995
         }
       ]
     },
@@ -261648,6 +261691,14 @@
         {
           "date": "2026-12-21",
           "value": 6160.259766
+        },
+        {
+          "date": "2026-12-22",
+          "value": 6173.029785
+        },
+        {
+          "date": "2026-12-23",
+          "value": 6241.5
         }
       ]
     },
@@ -272926,6 +272977,10 @@
         {
           "date": "2026-12-21",
           "value": 43.939999
+        },
+        {
+          "date": "2026-12-22",
+          "value": 44.240002
         }
       ]
     },
@@ -301104,6 +301159,14 @@
         {
           "date": "2026-12-21",
           "value": 60.549999
+        },
+        {
+          "date": "2026-12-22",
+          "value": 61.450001
+        },
+        {
+          "date": "2026-12-23",
+          "value": 61.540001
         }
       ]
     },
@@ -329282,6 +329345,14 @@
         {
           "date": "2026-12-21",
           "value": 87.260002
+        },
+        {
+          "date": "2026-12-22",
+          "value": 87.959999
+        },
+        {
+          "date": "2026-12-23",
+          "value": 88.370003
         }
       ]
     },
@@ -358859,11 +358930,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 5163.350098
+          "value": 5173.410156
         },
         {
           "date": "2026-12-23",
-          "value": 5212.620117
+          "value": 5223.439941
+        },
+        {
+          "date": "2026-12-24",
+          "value": 5243.459961
         }
       ]
     },
@@ -358873,7 +358948,7 @@
       "chart_symbol": "^SET.BK",
       "source": "SET Index daily history: Yahoo Finance plus TradingView SET:SET; official quote separate",
       "source_url": "https://finance.yahoo.com/quote/%5ESET.BK/history",
-      "note": "Completed daily history through 2026-12-22; official SET quote retained separately at 2026-12-23 12:02:46 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-23; official SET quote retained separately at 2026-12-24 12:07:32 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "points": [
         {
           "date": "1996-12-11",
@@ -396456,6 +396531,18 @@
           "source_url": "https://www.tradingview.com/symbols/SET-SET/",
           "source_kind": "TradingView daily SET Index history",
           "completed_session": true
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1453.43,
+          "open": 1452.76,
+          "high": 1458.26,
+          "low": 1449.54,
+          "close": 1453.43,
+          "volume": null,
+          "source_url": "https://www.tradingview.com/symbols/SET-SET/",
+          "source_kind": "TradingView daily SET Index history",
+          "completed_session": true
         }
       ],
       "provisional_points": [
@@ -396546,16 +396633,20 @@
         {
           "date": "2026-12-23",
           "value": 1455.22998
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1460.160034
         }
       ],
-      "completed_through": "2026-12-22",
+      "completed_through": "2026-12-23",
       "source_urls": [
         "https://finance.yahoo.com/quote/%5ESET.BK/history",
         "https://www.tradingview.com/symbols/SET-SET/",
         "https://www.set.or.th/en/market/index/set/overview"
       ],
       "history_fetch_mode": "live",
-      "market_session_date": "2026-12-22"
+      "market_session_date": "2026-12-23"
     },
     "mai": {
       "label": "mai Index",
@@ -396563,14 +396654,14 @@
       "chart_symbol": "SET:MAI",
       "source": "TradingView chart history for SET:MAI",
       "source_url": "https://www.tradingview.com/symbols/SET-MAI/",
-      "note": "Completed daily history through 2026-12-22; official SET quote retained separately at 2026-12-23 12:02:46 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-23; official SET quote retained separately at 2026-12-24 12:07:32 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "history_fetch_mode": "live",
       "history_fetch_status": {
         "mode": "live",
-        "fetched_at": "2026-12-23T05:05:02.029165+00:00",
-        "attempted_at": "2026-12-23T05:05:02.029165+00:00"
+        "fetched_at": "2026-12-24T05:09:58.648361+00:00",
+        "attempted_at": "2026-12-24T05:09:58.648361+00:00"
       },
-      "market_session_date": "2026-12-22",
+      "market_session_date": "2026-12-23",
       "points": [
         {
           "date": "2004-08-10",
@@ -418223,6 +418314,10 @@
         {
           "date": "2026-12-22",
           "value": 205.53
+        },
+        {
+          "date": "2026-12-23",
+          "value": 204.6
         }
       ]
     },
@@ -455477,6 +455572,14 @@
         {
           "date": "2026-12-21",
           "value": 7349.160156
+        },
+        {
+          "date": "2026-12-22",
+          "value": 7318.069824
+        },
+        {
+          "date": "2026-12-23",
+          "value": 7378.439941
         }
       ]
     },
@@ -492731,6 +492834,14 @@
         {
           "date": "2026-12-21",
           "value": 27897.919922
+        },
+        {
+          "date": "2026-12-22",
+          "value": 27528.259766
+        },
+        {
+          "date": "2026-12-23",
+          "value": 27865.039062
         }
       ]
     },
@@ -529985,6 +530096,14 @@
         {
           "date": "2026-12-21",
           "value": 2695.659912
+        },
+        {
+          "date": "2026-12-22",
+          "value": 2676.870117
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2688.780029
         }
       ]
     },
@@ -551919,6 +552038,14 @@
         {
           "date": "2026-12-21",
           "value": 83.540001
+        },
+        {
+          "date": "2026-12-22",
+          "value": 84.019997
+        },
+        {
+          "date": "2026-12-23",
+          "value": 84.639999
         }
       ]
     },
@@ -588212,11 +588339,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 61042.5
+          "value": 61013.601562
         },
         {
           "date": "2026-12-23",
-          "value": 60381.039062
+          "value": 60196.628906
+        },
+        {
+          "date": "2026-12-24",
+          "value": 60563.578125
         }
       ]
     },
@@ -616790,11 +616921,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 3609.602539
+          "value": 3603.056885
         },
         {
           "date": "2026-12-23",
-          "value": 3591.560547
+          "value": 3578.626953
+        },
+        {
+          "date": "2026-12-24",
+          "value": 3574.929688
         }
       ]
     },
@@ -653308,11 +653443,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 22301.699219
+          "value": 22230.679688
         },
         {
           "date": "2026-12-23",
-          "value": 22707.789062
+          "value": 22593.490234
+        },
+        {
+          "date": "2026-12-24",
+          "value": 22697.410156
         }
       ]
     },
@@ -672226,11 +672365,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 25391.650391
+          "value": 25465.199219
         },
         {
           "date": "2026-12-23",
-          "value": 25345.349609
+          "value": 25526.0
+        },
+        {
+          "date": "2026-12-24",
+          "value": 25335.75
         }
       ]
     },
@@ -684449,6 +684592,10 @@
         {
           "date": "2026-12-21",
           "value": 77.5
+        },
+        {
+          "date": "2026-12-22",
+          "value": 75.709999
         }
       ]
     },
@@ -712627,6 +712774,14 @@
         {
           "date": "2026-12-21",
           "value": 54.950001
+        },
+        {
+          "date": "2026-12-22",
+          "value": 55.25
+        },
+        {
+          "date": "2026-12-23",
+          "value": 55.52
         }
       ]
     },
@@ -740805,6 +740960,14 @@
         {
           "date": "2026-12-21",
           "value": 48.849998
+        },
+        {
+          "date": "2026-12-22",
+          "value": 48.889999
+        },
+        {
+          "date": "2026-12-23",
+          "value": 49.310001
         }
       ]
     },
@@ -767523,6 +767686,14 @@
         {
           "date": "2026-12-21",
           "value": 465.929993
+        },
+        {
+          "date": "2026-12-22",
+          "value": 443.850006
+        },
+        {
+          "date": "2026-12-23",
+          "value": 451.679993
         }
       ]
     },
@@ -795701,6 +795872,14 @@
         {
           "date": "2026-12-21",
           "value": 168.589996
+        },
+        {
+          "date": "2026-12-22",
+          "value": 164.740005
+        },
+        {
+          "date": "2026-12-23",
+          "value": 166.809998
         }
       ]
     },
@@ -823879,6 +824058,14 @@
         {
           "date": "2026-12-21",
           "value": 117.540001
+        },
+        {
+          "date": "2026-12-22",
+          "value": 118.080002
+        },
+        {
+          "date": "2026-12-23",
+          "value": 118.389999
         }
       ]
     },
@@ -832445,6 +832632,10 @@
         {
           "date": "2026-12-21",
           "value": 115.230003
+        },
+        {
+          "date": "2026-12-22",
+          "value": 116.230003
         }
       ]
     },
@@ -860623,6 +860814,14 @@
         {
           "date": "2026-12-21",
           "value": 166.75
+        },
+        {
+          "date": "2026-12-22",
+          "value": 166.440002
+        },
+        {
+          "date": "2026-12-23",
+          "value": 168.570007
         }
       ]
     },
@@ -888801,6 +889000,14 @@
         {
           "date": "2026-12-21",
           "value": 42.84
+        },
+        {
+          "date": "2026-12-22",
+          "value": 43.09
+        },
+        {
+          "date": "2026-12-23",
+          "value": 43.349998
         }
       ]
     },
@@ -914395,87 +914602,95 @@
         {
           "date": "2026-12-21",
           "value": 104.610001
+        },
+        {
+          "date": "2026-12-22",
+          "value": 103.489998
+        },
+        {
+          "date": "2026-12-23",
+          "value": 103.580002
         }
       ]
     }
   },
   "valuation_v04": {
     "SPY": {
-      "trailing_pe": 22.105698,
-      "forward_pe": 18.95,
+      "trailing_pe": 22.279825,
+      "forward_pe": 18.87,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": "State Street SPDR Price/Earnings Ratio FY1"
     },
     "QQQ": {
-      "trailing_pe": 25.134224,
+      "trailing_pe": 25.437326,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "IWM": {
-      "trailing_pe": 13.915104,
+      "trailing_pe": 13.977454,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "FEZ": {
-      "trailing_pe": 17.253862,
-      "forward_pe": 15.26,
+      "trailing_pe": 17.377438,
+      "forward_pe": 15.29,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": "State Street SPDR Price/Earnings Ratio FY1"
     },
     "VGK": {
-      "trailing_pe": 15.758133,
+      "trailing_pe": 15.874416,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "EWJ": {
-      "trailing_pe": 16.768276,
+      "trailing_pe": 16.839502,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "MCHI": {
-      "trailing_pe": 10.871046,
+      "trailing_pe": 10.961445,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "FXI": {
-      "trailing_pe": 9.268315,
+      "trailing_pe": 9.363375,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "INDA": {
-      "trailing_pe": 23.427942,
+      "trailing_pe": 23.4145,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "EWY": {
-      "trailing_pe": 5.806904,
+      "trailing_pe": 5.934123,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "ACWI": {
-      "trailing_pe": 18.780355,
+      "trailing_pe": 18.929771,
       "forward_pe": null,
       "source": "Yahoo Finance key-statistics embedded trailingPE",
       "forward_source": null
     },
     "SET": {
-      "trailing_pe": 13.52,
+      "trailing_pe": 13.51,
       "forward_pe": null,
-      "source": "SET Market Overview, as of 2026-12-22",
+      "source": "SET Market Overview, as of 2026-12-23",
       "forward_source": null
     },
     "mai": {
-      "trailing_pe": 56.96,
+      "trailing_pe": 56.71,
       "forward_pe": null,
-      "source": "SET Market Overview, as of 2026-12-22",
+      "source": "SET Market Overview, as of 2026-12-23",
       "forward_source": null
     }
   },
@@ -914484,9 +914699,9 @@
       {
         "name": "Buffett Indicator (US equities / GDP)",
         "desc": "US equity market value versus GDP; high percentile means high valuation risk.",
-        "latest": 2.5466168029038303,
+        "latest": 2.545723233044249,
         "date": "2026-07-01",
-        "delta": 0.41142217423472793,
+        "delta": 0.4105286043751466,
         "pct": 99.31972789115646,
         "signal": "Extreme",
         "color": "#d95445",
@@ -915078,7 +915293,7 @@
           },
           {
             "date": "2026-07-01",
-            "value": 2.5466168029038303
+            "value": 2.545723233044249
           }
         ]
       },
@@ -916138,18 +916353,14 @@
       {
         "name": "High Yield OAS",
         "desc": "Low high-yield spread can indicate elevated risk appetite.",
-        "latest": 3.57,
-        "date": "2026-12-21",
-        "delta": 0.6699999999999999,
-        "pct": 6.760204081632651,
+        "latest": 3.58,
+        "date": "2026-12-22",
+        "delta": 0.6800000000000002,
+        "pct": 6.496815286624198,
         "signal": "Cool",
         "color": "#4aaa63",
         "unit": "%",
         "spark": [
-          {
-            "date": "2025-12-24",
-            "value": 2.84
-          },
           {
             "date": "2025-12-26",
             "value": 2.86
@@ -917185,24 +917396,24 @@
           {
             "date": "2026-12-21",
             "value": 3.57
+          },
+          {
+            "date": "2026-12-22",
+            "value": 3.58
           }
         ]
       },
       {
         "name": "VIX complacency",
         "desc": "Low VIX can indicate market complacency.",
-        "latest": 17.35,
-        "date": "2026-12-22",
-        "delta": 2.4400000000000013,
-        "pct": 51.343251632238044,
+        "latest": 15.68,
+        "date": "2026-12-23",
+        "delta": 1.5999999999999996,
+        "pct": 63.44178082191781,
         "signal": "Warm",
         "color": "#d9b644",
         "unit": "",
         "spark": [
-          {
-            "date": "2025-12-19",
-            "value": 14.91
-          },
           {
             "date": "2025-12-22",
             "value": 14.08
@@ -918238,6 +918449,10 @@
           {
             "date": "2026-12-22",
             "value": 17.35
+          },
+          {
+            "date": "2026-12-23",
+            "value": 15.68
           }
         ]
       },
@@ -918245,17 +918460,13 @@
         "name": "Yield Curve 10Y-2Y",
         "desc": "Flat or inverted curve raises recession-cycle stress.",
         "latest": 0.16999999999999993,
-        "date": "2026-12-22",
-        "delta": -0.5100000000000002,
-        "pct": 79.88971780733053,
+        "date": "2026-12-23",
+        "delta": -0.56,
+        "pct": 79.88108108108108,
         "signal": "Frothy",
         "color": "#e9912f",
         "unit": "pp",
         "spark": [
-          {
-            "date": "2025-12-09",
-            "value": 0.5699999999999998
-          },
           {
             "date": "2025-12-10",
             "value": 0.5899999999999999
@@ -919290,6 +919501,10 @@
           },
           {
             "date": "2026-12-22",
+            "value": 0.16999999999999993
+          },
+          {
+            "date": "2026-12-23",
             "value": 0.16999999999999993
           }
         ]
@@ -920350,18 +920565,14 @@
       {
         "name": "Real Policy Proxy",
         "desc": "Fed Funds minus 10Y breakeven inflation.",
-        "latest": 1.9899999999999998,
-        "date": "2026-12-21",
-        "delta": 0.5899999999999999,
-        "pct": 82.63542705217681,
+        "latest": 1.9799999999999995,
+        "date": "2026-12-22",
+        "delta": 0.5799999999999996,
+        "pct": 82.32264495763417,
         "signal": "Extreme",
         "color": "#d95445",
         "unit": "pp",
         "spark": [
-          {
-            "date": "2025-12-09",
-            "value": 1.6300000000000003
-          },
           {
             "date": "2025-12-10",
             "value": 1.6400000000000001
@@ -921397,67 +921608,71 @@
           {
             "date": "2026-12-21",
             "value": 1.9899999999999998
+          },
+          {
+            "date": "2026-12-22",
+            "value": 1.9799999999999995
           }
         ]
       }
     ],
     "scores": {
-      "froth": 59,
+      "froth": 61,
       "recession": 65,
       "debt": 73,
-      "chip": 58,
+      "chip": 59,
       "chip1": 55,
       "chip2": 62,
-      "chip3": 60
+      "chip3": 64
     }
   },
   "current_market_fetch_status": {
     "VIX_History.csv": {
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "attempted_at": "2026-12-23T05:04:35.866783+00:00",
-      "last_successful_fetch": "2026-12-23T05:04:35.866783+00:00",
+      "attempted_at": "2026-12-24T05:09:32.708466+00:00",
+      "last_successful_fetch": "2026-12-24T05:09:32.708466+00:00",
       "mode": "live"
     },
     "DGS10.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "attempted_at": "2026-12-23T05:04:36.318413+00:00",
-      "last_successful_fetch": "2026-12-23T05:04:36.318413+00:00",
+      "attempted_at": "2026-12-24T05:09:33.253335+00:00",
+      "last_successful_fetch": "2026-12-24T05:09:33.253335+00:00",
       "mode": "live"
     },
     "DGS2.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "attempted_at": "2026-12-23T05:04:37.727749+00:00",
-      "last_successful_fetch": "2026-12-23T05:04:37.727749+00:00",
+      "attempted_at": "2026-12-24T05:09:35.460357+00:00",
+      "last_successful_fetch": "2026-12-24T05:09:35.460357+00:00",
       "mode": "live"
     },
     "treasury_yield_curve_2026.xml": {
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "attempted_at": "2026-12-23T05:04:41.885786+00:00",
-      "last_successful_fetch": "2026-12-23T05:04:41.885786+00:00",
+      "attempted_at": "2026-12-24T05:09:38.580775+00:00",
+      "last_successful_fetch": "2026-12-24T05:09:38.580775+00:00",
       "mode": "live"
     },
     "EFFR.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR",
-      "attempted_at": "2026-12-23T05:04:42.263242+00:00",
-      "last_successful_fetch": "2026-12-23T05:04:42.263242+00:00",
+      "attempted_at": "2026-12-24T05:09:38.873954+00:00",
+      "last_successful_fetch": "2026-12-24T05:09:38.873954+00:00",
       "mode": "live"
     },
     "nyfed_effr_latest.json": {
-      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-08&endDate=2026-12-23&type=rate",
-      "attempted_at": "2026-12-23T05:04:45.453280+00:00",
-      "last_successful_fetch": "2026-12-23T05:04:45.453280+00:00",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2026-11-09&endDate=2026-12-24&type=rate",
+      "attempted_at": "2026-12-24T05:09:41.122779+00:00",
+      "last_successful_fetch": "2026-12-24T05:09:41.122779+00:00",
       "mode": "live"
     },
     "T10YIE.csv": {
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
-      "attempted_at": "2026-12-23T05:04:45.896046+00:00",
-      "last_successful_fetch": "2026-12-23T05:04:45.896046+00:00",
+      "attempted_at": "2026-12-24T05:09:41.839996+00:00",
+      "last_successful_fetch": "2026-12-24T05:09:41.839996+00:00",
       "mode": "live"
     }
   },
-  "dashboard_refreshed_at": "2026-12-23 12:05:20 Bangkok",
+  "dashboard_refreshed_at": "2026-12-24 12:10:17 Bangkok",
   "ai_semiconductor_direct_v06": {
-    "generated_at": "2026-12-23 05:05:09 Bangkok",
+    "generated_at": "2026-12-24 05:10:06 Bangkok",
     "lookback_start": "2024-07-01",
     "capex": {
       "MSFT": [
@@ -924394,6 +924609,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 3.19,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "NeoCloud B200": [
@@ -925097,6 +925319,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/b200",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 7.52,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/b200",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "Hyperscaler H100": [
@@ -925793,6 +926022,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 7.13,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ]
     },
@@ -925891,11 +926127,11 @@
   "source_refresh_status": {
     "meta_q2_release": {
       "mode": "live",
-      "fetched_at": "2026-12-23T05:05:11.567769+00:00",
-      "attempted_at": "2026-12-23T05:05:11.567769+00:00"
+      "fetched_at": "2026-12-24T05:10:07.986769+00:00",
+      "attempted_at": "2026-12-24T05:10:07.986769+00:00"
     },
     "alphabet_q3_release": {
-      "attempted_at": "2026-12-23T05:05:15.583348+00:00",
+      "attempted_at": "2026-12-24T05:10:12.047591+00:00",
       "mode": "live",
       "period_end": "2026-09-30",
       "value": 51.355
@@ -925907,10 +926143,10 @@
     "archive": "work/raw/dashboard_history.json"
   },
   "ai_semiconductor_direct_v08": {
-    "generated_at": "2026-12-23 12:05:18 Bangkok",
-    "data_source_generated_at": "2026-12-23 05:05:09 Bangkok",
-    "window_start": "2024-12-23",
-    "window_end": "2026-12-23",
+    "generated_at": "2026-12-24 12:10:15 Bangkok",
+    "data_source_generated_at": "2026-12-24 05:10:06 Bangkok",
+    "window_start": "2024-12-24",
+    "window_end": "2026-12-24",
     "groups": [
       {
         "id": "gpu-rental",
@@ -925920,7 +926156,7 @@
         "badge": "Sparse public observations",
         "badge_class": "ai-badge-warn",
         "coverage": "Published dated readings are refreshed from Silicon Data and accumulated with historical observations. The full 2-year chart window is shown, but missing dates are not interpolated; full older daily history remains a licensed-data gap.",
-        "latest": "NeoCloud H100 3.20 (2026-12-22) | NeoCloud B200 7.52 (2026-12-22) | Hyperscaler H100 7.13 (2026-12-22)",
+        "latest": "NeoCloud H100 3.19 (2026-12-23) | NeoCloud B200 7.52 (2026-12-23) | Hyperscaler H100 7.13 (2026-12-23)",
         "series": [
           {
             "name": "NeoCloud H100",
@@ -926734,6 +926970,14 @@
                 "source": "Silicon Data official public index reading",
                 "source_url": "https://www.silicondata.com/products/silicon-index/h100",
                 "basis": "Published dated observation; no interpolation"
+              },
+              {
+                "date": "2026-12-23",
+                "value": 3.19,
+                "source_kind": "GPU rental observation",
+                "source": "Silicon Data official public index reading",
+                "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+                "basis": "Published dated observation; no interpolation"
               }
             ]
           },
@@ -927542,6 +927786,14 @@
                 "source": "Silicon Data official public index reading",
                 "source_url": "https://www.silicondata.com/products/silicon-index/b200",
                 "basis": "Published dated observation; no interpolation"
+              },
+              {
+                "date": "2026-12-23",
+                "value": 7.52,
+                "source_kind": "GPU rental observation",
+                "source": "Silicon Data official public index reading",
+                "source_url": "https://www.silicondata.com/products/silicon-index/b200",
+                "basis": "Published dated observation; no interpolation"
               }
             ]
           },
@@ -928337,6 +928589,14 @@
               },
               {
                 "date": "2026-12-22",
+                "value": 7.13,
+                "source_kind": "GPU rental observation",
+                "source": "Silicon Data official public index reading",
+                "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+                "basis": "Published dated observation; no interpolation"
+              },
+              {
+                "date": "2026-12-23",
                 "value": 7.13,
                 "source_kind": "GPU rental observation",
                 "source": "Silicon Data official public index reading",
@@ -930465,6 +930725,27 @@
             "date": "2026-12-22",
             "metric": "NeoCloud H100",
             "value": 3.2,
+            "source": "Silicon Data official public index reading",
+            "source_url": "https://www.silicondata.com/products/silicon-index/h100"
+          },
+          {
+            "date": "2026-12-23",
+            "metric": "Hyperscaler H100",
+            "value": 7.13,
+            "source": "Silicon Data official public index reading",
+            "source_url": "https://www.silicondata.com/products/silicon-index/h100"
+          },
+          {
+            "date": "2026-12-23",
+            "metric": "NeoCloud B200",
+            "value": 7.52,
+            "source": "Silicon Data official public index reading",
+            "source_url": "https://www.silicondata.com/products/silicon-index/b200"
+          },
+          {
+            "date": "2026-12-23",
+            "metric": "NeoCloud H100",
+            "value": 3.19,
             "source": "Silicon Data official public index reading",
             "source_url": "https://www.silicondata.com/products/silicon-index/h100"
           }
