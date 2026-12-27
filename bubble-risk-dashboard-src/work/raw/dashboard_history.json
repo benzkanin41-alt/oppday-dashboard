@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-26 11:55:33 Bangkok",
+  "snapshot_generated_at": "2026-12-27 11:42:53 Bangkok",
   "prices": {
     "IBB": {
       "label": "Nasdaq theme: Biotechnology",
@@ -255046,8 +255046,8 @@
       "history_fetch_mode": "live",
       "history_fetch_status": {
         "mode": "live",
-        "fetched_at": "2026-12-26T04:55:09.974599+00:00",
-        "attempted_at": "2026-12-26T04:55:09.974599+00:00"
+        "fetched_at": "2026-12-27T04:42:28.775317+00:00",
+        "attempted_at": "2026-12-27T04:42:28.775317+00:00"
       },
       "market_session_date": "2026-12-25",
       "points": [
@@ -875289,6 +875289,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-26",
+          "value": 3.14,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "NeoCloud B200": [
@@ -876013,6 +876020,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/b200",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-26",
+          "value": 7.43,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/b200",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "Hyperscaler H100": [
@@ -876726,6 +876740,13 @@
         },
         {
           "date": "2026-12-25",
+          "value": 7.14,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-26",
           "value": 7.14,
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
