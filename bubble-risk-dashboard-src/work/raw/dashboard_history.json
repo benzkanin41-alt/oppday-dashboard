@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-27 11:42:53 Bangkok",
+  "snapshot_generated_at": "2026-12-28 12:06:29 Bangkok",
   "prices": {
     "IBB": {
       "label": "Nasdaq theme: Biotechnology",
@@ -217299,6 +217299,10 @@
         {
           "date": "2026-12-24",
           "value": 5246.430176
+        },
+        {
+          "date": "2026-12-28",
+          "value": 5162.160156
         }
       ]
     },
@@ -217308,7 +217312,7 @@
       "chart_symbol": "^SET.BK",
       "source": "SET Index daily history: Yahoo Finance plus TradingView SET:SET; official quote separate",
       "source_url": "https://finance.yahoo.com/quote/%5ESET.BK/history",
-      "note": "Completed daily history through 2026-12-25; official SET quote retained separately at 2026-12-26 03:20:05 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-25; official SET quote retained separately at 2026-12-28 12:03:55 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "points": [
         {
           "date": "1996-12-11",
@@ -255025,6 +255029,10 @@
         {
           "date": "2026-12-25",
           "value": 1466.469971
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1464.959961
         }
       ],
       "completed_through": "2026-12-25",
@@ -255042,12 +255050,12 @@
       "chart_symbol": "SET:MAI",
       "source": "TradingView chart history for SET:MAI",
       "source_url": "https://www.tradingview.com/symbols/SET-MAI/",
-      "note": "Completed daily history through 2026-12-25; official SET quote retained separately at 2026-12-26 03:20:05 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-25; official SET quote retained separately at 2026-12-28 12:03:55 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "history_fetch_mode": "live",
       "history_fetch_status": {
         "mode": "live",
-        "fetched_at": "2026-12-27T04:42:28.775317+00:00",
-        "attempted_at": "2026-12-27T04:42:28.775317+00:00"
+        "fetched_at": "2026-12-28T05:06:04.406521+00:00",
+        "attempted_at": "2026-12-28T05:06:04.406521+00:00"
       },
       "market_session_date": "2026-12-25",
       "points": [
@@ -446764,6 +446772,10 @@
         {
           "date": "2026-12-25",
           "value": 60245.039062
+        },
+        {
+          "date": "2026-12-28",
+          "value": 60036.71875
         }
       ]
     },
@@ -475350,6 +475362,10 @@
         {
           "date": "2026-12-25",
           "value": 3557.737061
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3554.363037
         }
       ]
     },
@@ -511872,6 +511888,10 @@
         {
           "date": "2026-12-24",
           "value": 22697.410156
+        },
+        {
+          "date": "2026-12-28",
+          "value": 22462.310547
         }
       ]
     },
@@ -530794,6 +530814,10 @@
         {
           "date": "2026-12-24",
           "value": 25280.400391
+        },
+        {
+          "date": "2026-12-28",
+          "value": 25316.449219
         }
       ]
     },
@@ -875296,6 +875320,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-27",
+          "value": 3.14,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "NeoCloud B200": [
@@ -876027,6 +876058,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/b200",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-27",
+          "value": 7.35,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/b200",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "Hyperscaler H100": [
@@ -876751,6 +876789,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-27",
+          "value": 7.14,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ]
     },
@@ -877132,6 +877177,16 @@
       "original_point": {
         "date": "2026-12-25",
         "value": 1466.469971
+      },
+      "market_session_date": null,
+      "source_url": "https://www.tradingview.com/symbols/SET-SET/",
+      "reason": "Unverified or intraday daily bar retained separately; requires a completed-session source replacement."
+    },
+    {
+      "symbol": "SET",
+      "original_point": {
+        "date": "2026-12-28",
+        "value": 1464.959961
       },
       "market_session_date": null,
       "source_url": "https://www.tradingview.com/symbols/SET-SET/",
