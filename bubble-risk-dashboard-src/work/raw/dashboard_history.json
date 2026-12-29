@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-28 12:06:29 Bangkok",
+  "snapshot_generated_at": "2026-12-29 13:12:43 Bangkok",
   "prices": {
     "IBB": {
       "label": "Nasdaq theme: Biotechnology",
@@ -26033,6 +26033,10 @@
         {
           "date": "2026-12-24",
           "value": 222.029999
+        },
+        {
+          "date": "2026-12-28",
+          "value": 220.679993
         }
       ]
     },
@@ -37587,6 +37591,10 @@
         {
           "date": "2026-12-24",
           "value": 119.199997
+        },
+        {
+          "date": "2026-12-28",
+          "value": 119.029999
         }
       ]
     },
@@ -53165,6 +53173,10 @@
         {
           "date": "2026-12-24",
           "value": 163.330002
+        },
+        {
+          "date": "2026-12-28",
+          "value": 161.889999
         }
       ]
     },
@@ -72043,6 +72055,10 @@
         {
           "date": "2026-12-24",
           "value": 151.949997
+        },
+        {
+          "date": "2026-12-28",
+          "value": 151.279999
         }
       ]
     },
@@ -100233,6 +100249,10 @@
         {
           "date": "2026-12-24",
           "value": 181.479996
+        },
+        {
+          "date": "2026-12-28",
+          "value": 181.350006
         }
       ]
     },
@@ -120043,6 +120063,10 @@
         {
           "date": "2026-12-24",
           "value": 6257.189941
+        },
+        {
+          "date": "2026-12-28",
+          "value": 6290.640137
         }
       ]
     },
@@ -131333,6 +131357,10 @@
         {
           "date": "2026-12-24",
           "value": 45.169998
+        },
+        {
+          "date": "2026-12-28",
+          "value": 45.18
         }
       ]
     },
@@ -159523,6 +159551,10 @@
         {
           "date": "2026-12-24",
           "value": 62.080002
+        },
+        {
+          "date": "2026-12-28",
+          "value": 62.299999
         }
       ]
     },
@@ -187713,6 +187745,10 @@
         {
           "date": "2026-12-24",
           "value": 89.010002
+        },
+        {
+          "date": "2026-12-28",
+          "value": 89.290001
         }
       ]
     },
@@ -217302,7 +217338,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 5162.160156
+          "value": 5139.089844
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5228.959961
         }
       ]
     },
@@ -217312,7 +217352,7 @@
       "chart_symbol": "^SET.BK",
       "source": "SET Index daily history: Yahoo Finance plus TradingView SET:SET; official quote separate",
       "source_url": "https://finance.yahoo.com/quote/%5ESET.BK/history",
-      "note": "Completed daily history through 2026-12-25; official SET quote retained separately at 2026-12-28 12:03:55 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-28; official SET quote retained separately at 2026-12-29 13:09:44 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "points": [
         {
           "date": "1996-12-11",
@@ -254931,6 +254971,18 @@
           "source_url": "https://www.tradingview.com/symbols/SET-SET/",
           "source_kind": "TradingView daily SET Index history",
           "completed_session": true
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1468.94,
+          "open": 1463.9,
+          "high": 1468.94,
+          "low": 1458.93,
+          "close": 1468.94,
+          "volume": null,
+          "source_url": "https://www.tradingview.com/symbols/SET-SET/",
+          "source_kind": "TradingView daily SET Index history",
+          "completed_session": true
         }
       ],
       "provisional_points": [
@@ -255033,16 +255085,20 @@
         {
           "date": "2026-12-28",
           "value": 1464.959961
+        },
+        {
+          "date": "2026-12-29",
+          "value": 1484.52002
         }
       ],
-      "completed_through": "2026-12-25",
+      "completed_through": "2026-12-28",
       "source_urls": [
         "https://finance.yahoo.com/quote/%5ESET.BK/history",
         "https://www.tradingview.com/symbols/SET-SET/",
         "https://www.set.or.th/en/market/index/set/overview"
       ],
       "history_fetch_mode": "live",
-      "market_session_date": "2026-12-25"
+      "market_session_date": "2026-12-28"
     },
     "mai": {
       "label": "mai Index",
@@ -255050,14 +255106,14 @@
       "chart_symbol": "SET:MAI",
       "source": "TradingView chart history for SET:MAI",
       "source_url": "https://www.tradingview.com/symbols/SET-MAI/",
-      "note": "Completed daily history through 2026-12-25; official SET quote retained separately at 2026-12-28 12:03:55 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
+      "note": "Completed daily history through 2026-12-28; official SET quote retained separately at 2026-12-29 13:09:59 Bangkok. Quote/history reconciliation: session_unresolved. Price-return metrics use completed historical closes, not the page-update timestamp.",
       "history_fetch_mode": "live",
       "history_fetch_status": {
         "mode": "live",
-        "fetched_at": "2026-12-28T05:06:04.406521+00:00",
-        "attempted_at": "2026-12-28T05:06:04.406521+00:00"
+        "fetched_at": "2026-12-29T06:12:18.817864+00:00",
+        "attempted_at": "2026-12-29T06:12:18.817864+00:00"
       },
-      "market_session_date": "2026-12-25",
+      "market_session_date": "2026-12-28",
       "points": [
         {
           "date": "2004-08-10",
@@ -276722,6 +276778,10 @@
         {
           "date": "2026-12-25",
           "value": 205.88
+        },
+        {
+          "date": "2026-12-28",
+          "value": 204.49
         }
       ]
     },
@@ -313988,6 +314048,10 @@
         {
           "date": "2026-12-24",
           "value": 7430.930176
+        },
+        {
+          "date": "2026-12-28",
+          "value": 7418.970215
         }
       ]
     },
@@ -351254,6 +351318,10 @@
         {
           "date": "2026-12-24",
           "value": 28003.509766
+        },
+        {
+          "date": "2026-12-28",
+          "value": 27924.630859
         }
       ]
     },
@@ -388520,6 +388588,10 @@
         {
           "date": "2026-12-24",
           "value": 2701.399902
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2692.189941
         }
       ]
     },
@@ -410466,6 +410538,10 @@
         {
           "date": "2026-12-24",
           "value": 85.610001
+        },
+        {
+          "date": "2026-12-28",
+          "value": 85.220001
         }
       ]
     },
@@ -446775,7 +446851,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 60036.71875
+          "value": 59947.269531
+        },
+        {
+          "date": "2026-12-29",
+          "value": 60606.289062
         }
       ]
     },
@@ -475365,7 +475445,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 3554.363037
+          "value": 3553.669922
+        },
+        {
+          "date": "2026-12-29",
+          "value": 3561.140625
         }
       ]
     },
@@ -511891,7 +511975,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 22462.310547
+          "value": 22383.550781
+        },
+        {
+          "date": "2026-12-29",
+          "value": 22588.599609
         }
       ]
     },
@@ -530817,7 +530905,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 25316.449219
+          "value": 25390.650391
+        },
+        {
+          "date": "2026-12-29",
+          "value": 25267.550781
         }
       ]
     },
@@ -543048,6 +543140,10 @@
         {
           "date": "2026-12-24",
           "value": 77.199997
+        },
+        {
+          "date": "2026-12-28",
+          "value": 76.010002
         }
       ]
     },
@@ -571238,6 +571334,10 @@
         {
           "date": "2026-12-24",
           "value": 56.099998
+        },
+        {
+          "date": "2026-12-28",
+          "value": 55.98
         }
       ]
     },
@@ -599428,6 +599528,10 @@
         {
           "date": "2026-12-24",
           "value": 49.73
+        },
+        {
+          "date": "2026-12-28",
+          "value": 49.869999
         }
       ]
     },
@@ -626158,6 +626262,10 @@
         {
           "date": "2026-12-24",
           "value": 448.649994
+        },
+        {
+          "date": "2026-12-28",
+          "value": 451.880005
         }
       ]
     },
@@ -654348,6 +654456,10 @@
         {
           "date": "2026-12-24",
           "value": 167.559998
+        },
+        {
+          "date": "2026-12-28",
+          "value": 167.339996
         }
       ]
     },
@@ -682538,6 +682650,10 @@
         {
           "date": "2026-12-24",
           "value": 119.010002
+        },
+        {
+          "date": "2026-12-28",
+          "value": 118.510002
         }
       ]
     },
@@ -691116,6 +691232,10 @@
         {
           "date": "2026-12-24",
           "value": 118.029999
+        },
+        {
+          "date": "2026-12-28",
+          "value": 117.0
         }
       ]
     },
@@ -719305,6 +719425,10 @@
         },
         {
           "date": "2026-12-24",
+          "value": 169.660004
+        },
+        {
+          "date": "2026-12-28",
           "value": 169.660004
         }
       ]
@@ -747496,6 +747620,10 @@
         {
           "date": "2026-12-24",
           "value": 43.689999
+        },
+        {
+          "date": "2026-12-28",
+          "value": 43.630001
         }
       ]
     },
@@ -773102,6 +773230,10 @@
         {
           "date": "2026-12-24",
           "value": 104.870003
+        },
+        {
+          "date": "2026-12-28",
+          "value": 104.209999
         }
       ]
     }
@@ -773112,12 +773244,12 @@
       "label": "U.S. Treasury Daily Treasury Rates",
       "source": "FRED historical series plus U.S. Treasury official daily XML for current year/latest",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "latest": {
         "2Y": 4.85,
-        "5Y": 4.86,
+        "5Y": 4.87,
         "10Y": 5.04,
-        "30Y": 5.43
+        "30Y": 5.44
       },
       "history": [
         {
@@ -837876,6 +838008,13 @@
           "5Y": 4.86,
           "10Y": 5.04,
           "30Y": 5.43
+        },
+        {
+          "date": "2026-12-28",
+          "2Y": 4.85,
+          "5Y": 4.87,
+          "10Y": 5.04,
+          "30Y": 5.44
         }
       ]
     },
@@ -875327,6 +875466,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3.15,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "NeoCloud B200": [
@@ -876065,6 +876211,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/b200",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 7.37,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/b200",
+          "basis": "Published dated observation; no interpolation"
         }
       ],
       "Hyperscaler H100": [
@@ -876796,6 +876949,13 @@
           "source": "Silicon Data official public index reading",
           "source_url": "https://www.silicondata.com/products/silicon-index/h100",
           "basis": "Published dated observation; no interpolation"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 7.11,
+          "source": "Silicon Data official public index reading",
+          "source_url": "https://www.silicondata.com/products/silicon-index/h100",
+          "basis": "Published dated observation; no interpolation"
         }
       ]
     },
@@ -877187,6 +877347,16 @@
       "original_point": {
         "date": "2026-12-28",
         "value": 1464.959961
+      },
+      "market_session_date": null,
+      "source_url": "https://www.tradingview.com/symbols/SET-SET/",
+      "reason": "Unverified or intraday daily bar retained separately; requires a completed-session source replacement."
+    },
+    {
+      "symbol": "SET",
+      "original_point": {
+        "date": "2026-12-29",
+        "value": 1484.52002
       },
       "market_session_date": null,
       "source_url": "https://www.tradingview.com/symbols/SET-SET/",
