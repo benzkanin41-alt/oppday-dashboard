@@ -1,9 +1,9 @@
 {
   "source": "TradingView chart websocket",
   "symbol": "SET:MAI",
-  "fetched_at": "2026-12-29T06:12:18.817864+00:00",
+  "fetched_at": "2026-12-30T05:17:03.001483+00:00",
   "schema_version": 2,
-  "completed_through": "2026-12-28",
+  "completed_through": "2026-12-29",
   "points": [
     {
       "date": "2004-08-10",
@@ -48756,6 +48756,15 @@
       "high": 206.39,
       "low": 204.49,
       "close": 204.49,
+      "volume": null
+    },
+    {
+      "date": "2026-12-29",
+      "value": 205.4,
+      "open": 204.63,
+      "high": 205.87,
+      "low": 204.63,
+      "close": 205.4,
       "volume": null
     }
   ]
