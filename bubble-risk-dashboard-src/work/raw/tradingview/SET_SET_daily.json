@@ -1,9 +1,9 @@
 {
   "source": "TradingView chart websocket",
   "symbol": "SET:SET",
-  "fetched_at": "2026-12-30T05:17:06.453545+00:00",
+  "fetched_at": "2026-12-31T05:20:42.851977+00:00",
   "schema_version": 2,
-  "completed_through": "2026-12-29",
+  "completed_through": "2026-12-30",
   "points": [
     {
       "date": "2022-11-16",
@@ -8994,6 +8994,15 @@
       "high": 1489.21,
       "low": 1474.42,
       "close": 1485.83,
+      "volume": null
+    },
+    {
+      "date": "2026-12-30",
+      "value": 1487.13,
+      "open": 1486.94,
+      "high": 1488.0,
+      "low": 1481.59,
+      "close": 1487.13,
       "volume": null
     }
   ]
